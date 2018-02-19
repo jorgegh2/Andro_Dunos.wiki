@@ -4,4 +4,6 @@
 
 ## 2. [General Analysis](General_Analysis) ##
 
+## 3. [Design](Design) ##
+
 [Page](https://jorgegh2.github.io/Project1/)

@@ -11,9 +11,9 @@ In a not too distant future,  the humans have been able to develop the needed te
 
 **Management:** [Jorge Gemas](https://github.com/jorgegh2)
 
-**Art/Design:** [Nadine Gutierrez](https://github.com/Nadine044)
+**Art/Design:** [Nadine Gutiérrez](https://github.com/Nadine044)
 
-**Code:** [Marti Torras](https://github.com/martitorras)
+**Code:** [Martí Torras](https://github.com/martitorras)
 
 **QA:** [Gerard Marcos](https://github.com/vsRushy)
 

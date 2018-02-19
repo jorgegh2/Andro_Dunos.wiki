@@ -1,6 +1,6 @@
 # Andro Dunos #
 
-![AndroDunos_Logo](http://img2.game-oldies.com/sites/default/files/packshots/snk-neo-geo/androdun.png)
+![AndroDunos_Logo](https://edgeemu.net/screenshots/mame/Named_Titles/androdun.png)
 
 ## About ##
 

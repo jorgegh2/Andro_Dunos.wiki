@@ -2,7 +2,7 @@
 
 ## Game Description ##
 
-In a not too distant future,  the humans have been able to develop the needed technology for the space conquest. However, after years of authentic scientific furor and great advences in this aspect, the planet Earth has been attacked by a mysterious alien race, which has endangered the future of humanity. Immediately, humans build two ships Space Attack, the most powerful weapons ever created, hoping to defeat the alien army and this force its final withdrawal. 
+In a not too distant future,  the humans have been able to develop the necessary technology for the space conquest. However, after years of authentic scientific furor and great advences in that field, the planet Earth has been attacked by a mysterious alien race, which has endangered the future of humanity. Thereupon, humans have build two spaceships called Space Attack: the most powerful weapons ever created, hoping to defeat the alien army and their force its final withdrawal. 
 
 
 ![AndroDunos_Logo](https://edgeemu.net/screenshots/mame/Named_Titles/androdun.png)

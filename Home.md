@@ -2,18 +2,15 @@
 
 ![AndroDunos_Logo](https://edgeemu.net/screenshots/mame/Named_Titles/androdun.png)
 
-## About ##
-
-
 ## Team ##
 
-Management: [Jorge Gemas](https://github.com/jorgegh2)
+**Management:** [Jorge Gemas](https://github.com/jorgegh2)
 
 **Art/Design:** [Nadine Gutierrez](https://github.com/Nadine044)
 
-Code: [Marti Torras](https://github.com/martitorras)
+**Code:** [Marti Torras](https://github.com/martitorras)
 
-QA: [Gerard Marcos](https://github.com/vsRushy)
+**QA:** [Gerard Marcos](https://github.com/vsRushy)
 
 ## Index ##
 

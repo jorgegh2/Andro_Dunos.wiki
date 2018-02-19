@@ -8,4 +8,8 @@
 
 ## 4. [User Interface](User_Interface) ##
 
+## 5. [Audio](Audio) ##
+
+## 6. [Art](Art) ##
+
 [Page](https://jorgegh2.github.io/Project1/)

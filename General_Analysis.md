@@ -1,1 +1,13 @@
-Hola
+**Andro Dunos** is an arcade **Shoot 'em up** videogame developed for the **Neo-Geo** by Visco Corporation in 1992. It is based on a **side-scrolling** mechanic. The game offers both **1 player mode** and **2 players mode**. Because of the year it was released and the hardware available, it can't be played on-line.
+
+There are many different games like this one, such as **R-Type**, **Salamander**, **Gradius** and **Last Resort**.
+
+## Technical Profile ##
+Andro Dunos was especifically released for the Neo-Geo. The specifications of this videogame console are:
+
+* **Main CPU**: Motorola 68000, which is a 16-bit processor that runs at 12MHz.
+* **Secondary CPU**: ZiLOG Z-80A, which is a 8-bit processor that runs at 4MHz.
+* **GPU**: Custom graphics card made by the creators of the Neo-Geo, SNK. 
+* **Native Resolution**: 320 x 224 pixels.
+* **FPS**: stable 60 frames per second.
+* ****: 

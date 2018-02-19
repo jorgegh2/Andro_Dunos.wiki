@@ -7,10 +7,13 @@
 
 ## Team ##
 
-*** Management:** [Jorge Gemas](https://github.com/jorgegh2)
-*** Art/Design:** [Nadine Gutierrez](https://github.com/Nadine044)
-*** Code:** [Marti Torras](https://github.com/martitorras)
-*** QA:** [Gerard Marcos](https://github.com/vsRushy) 
+** Management:** [Jorge Gemas](https://github.com/jorgegh2)
+
+** Art/Design:** [Nadine Gutierrez](https://github.com/Nadine044)
+
+** Code:** [Marti Torras](https://github.com/martitorras)
+
+** QA:** [Gerard Marcos](https://github.com/vsRushy) 
 
 ## Index ##
 

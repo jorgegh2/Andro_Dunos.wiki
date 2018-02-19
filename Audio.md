@@ -1,10 +1,15 @@
 # MUSIC LIST #
 
 ·BGM 01: Title - Title Jingle
+
 ·BGM 02: Instructions & Ending Theme Part I - Credits
+
 ·BGM 03: Combat Launch
+
 ·BGM 04: Stage 1 - The Moon
+
 ·BGM 05: Boss Theme - Stage 1 & 5
+
 
 # FX LIST #
 

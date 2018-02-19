@@ -9,11 +9,11 @@
 
 Management: [Jorge Gemas](https://github.com/jorgegh2)
 
-Art/Design:** [Nadine Gutierrez](https://github.com/Nadine044)
+**Art/Design:** [Nadine Gutierrez](https://github.com/Nadine044)
 
-Code:** [Marti Torras](https://github.com/martitorras)
+Code: [Marti Torras](https://github.com/martitorras)
 
-QA: [b][Gerard Marcos](https://github.com/vsRushy)[/b]
+QA: [Gerard Marcos](https://github.com/vsRushy)
 
 ## Index ##
 

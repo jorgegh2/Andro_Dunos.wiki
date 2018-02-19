@@ -1,7 +1,7 @@
 # Game Analysis #
 
-## [Welcome Page](Welcome_Page) ##
+## 1. [Welcome Page](Welcome_Page) ##
 
-## [General Analysis](General_Analysis) ##
+## 2. [General Analysis](General_Analysis) ##
 
 [Page](https://jorgegh2.github.io/Project1/)

@@ -11,7 +11,7 @@ Andro Dunos was especifically released for the Neo-Geo. The specifications of th
 * **Secondary CPU**: ZiLOG Z-80A, which is a 8-bit processor that runs at 4MHz.
 * **GPU**: Custom graphics card made by the creators of the Neo-Geo, SNK.
 * **Native Resolution**: 320 x 224 pixels.
-* **FPS**:Stable 60 frames per second. An integrated circuit allowed the console to show 4096 colors and 380 sprites at the same time.
+* **FPS**: Stable 60 frames per second. An integrated circuit allowed the console to show 4096 colors and 380 sprites at the same time.
 * **Memory**: 64 KB of RAM.
 * **Sound**: Yamaha YM2610 chip, which has 15 channels of audio.
 * **Power Consumption**: 8 Watts (although posterior Neo-Geo's consumed 5 Watts only).

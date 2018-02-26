@@ -9,7 +9,6 @@ In a not too distant future,  the humans have been able to develop the necessary
 
 ## Team ##
 
-![_Team Photo_](https://iforo.3djuegos.com/files_foros/7w/7wiy.jpg)
 
 **Management:** [Jorge Gemas](https://github.com/jorgegh2)
 
@@ -18,6 +17,8 @@ In a not too distant future,  the humans have been able to develop the necessary
 **Code:** [Martí Torras](https://github.com/martitorras)
 
 **QA:** [Gerard Marcos](https://github.com/vsRushy)
+
+![_Team Photo_](https://iforo.3djuegos.com/files_foros/7w/7wiy.jpg)
 
 ## Index ##
 

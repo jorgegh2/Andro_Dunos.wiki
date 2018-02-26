@@ -10,7 +10,8 @@
    * Andro Dunos logo appears at 25.25 sec approx (from Insert Coin screen) – lasts 5.00 sec approx.
    * Andro Dunos best records – lasts 5 sec approx, after Andro Dunos logo in Insert Coin screen.
 
-NOTE: If the Player still doesn’t press the key to play, a loop appears doing the same from NEO-GEO screen to Insert Coin screen and it’s secondary parts, but changing the in-game level.
+   NOTE: If the Player still doesn’t press the key to play, a loop appears doing the same from NEO-GEO screen to Insert 
+Coin screen and it’s secondary parts, but changing the in-game level.
 
 2. Main Menu screen (if the player inserts a single coin). Maximum credits: 99.
    * If the player inserts more than 1 coin, the text at the middle changes to let the players know they can play together.

@@ -10,5 +10,6 @@
    * Andro Dunos logo appears at 25.25 sec approx (from Insert Coin screen) – lasts 5.00 sec approx.
    * Andro Dunos best records – lasts 5 sec approx, after Andro Dunos logo in Insert Coin screen.
 
+NOTE: If the Player still doesn’t press the key to play, a loop appears doing the same from NEO-GEO screen to Insert Coin screen and it’s secondary parts, but changing the in-game level.
 
 ## HUD Analysis ##

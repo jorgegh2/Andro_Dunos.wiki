@@ -13,5 +13,6 @@
 NOTE: If the Player still doesn’t press the key to play, a loop appears doing the same from NEO-GEO screen to Insert Coin screen and it’s secondary parts, but changing the in-game level.
 
 Main Menu screen (if the player inserts a single coin). Maximum credits: 99.
+   * If the player inserts more than 1 coin, the text at the middle changes to let the players know they can play together.
 
 ## HUD Analysis ##

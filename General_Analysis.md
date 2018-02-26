@@ -1,10 +1,9 @@
-**Andro Dunos** is an arcade **Shoot 'em up** videogame developed for the **Neo-Geo** by Visco Corporation in 1992. It is based on a **side-scrolling** mechanic. The game offers both **1 player mode** and **2 players mode**. Because of the year it was released and the hardware available, it can't be played on-line.
+## Genre ##
+**Andro Dunos** is an **arcade side-scrolling Shoot 'em up** videogame. The game offers both **1 player mode** and **2 players mode**. Because of the year it was released and the hardware available, it doesn't offer an on-line mode. Every game lasts 30 minutes, depending on the skill level of the player. It is a hard game, because the player has to dodge every single shot of the enemies, and also kill them. There are 7 stages, which every one of them has a final boss.
 
 There are many different games like this one, such as **R-Type**, **Salamander**, **Gradius** and **Last Resort**.
 
-
-
-## Technical Profile ##
+## Technical profile ##
 Andro Dunos was especifically released for the Neo-Geo. The specifications of this videogame console are:
 
 * **Main CPU**: Motorola 68000, which is a 16-bit processor that runs at 12MHz.
@@ -15,3 +14,5 @@ Andro Dunos was especifically released for the Neo-Geo. The specifications of th
 * **Memory**: 64 KB of RAM.
 * **Sound**: Yamaha YM2610 chip, which has 15 channels of audio.
 * **Power Consumption**: 8 Watts (although posterior Neo-Geo's consumed 5 Watts only).
+
+## History of the game ##

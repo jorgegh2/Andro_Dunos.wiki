@@ -1,7 +1,9 @@
 ## Genre ##
 **Andro Dunos** is an **arcade side-scrolling Shoot 'em up** videogame. The game offers both **1 player mode** and **2 players mode**. Because of the year it was released and the hardware available, it doesn't offer an on-line mode. Every game lasts **30 minutes**, but it heavily relies on the skill level of the player. It is a hard game, because the player has to dodge every single shot of the enemies to not to die, and also kill them. In addition, there are different moving objects from the environment, for example, gates. There are **7 stages**, which every one of them has a **final boss**.
 
-There are many different games like this one, such as **R-Type**, **Salamander**, **Gradius** and **Last Resort**.
+There are many different games like this one, such as **R-Type**, **Salamander**, **Gradius**, **Last Resort** and **Axelay**.
+
+In the year 1992, both Andro Dunos and Axelay were released. These two videogames were 
 
 ## Technical profile ##
 Andro Dunos was especifically released for the **Neo-Geo**. The **specifications** of this videogame console are:

@@ -9,7 +9,7 @@ In a not too distant future,  the humans have been able to develop the necessary
 
 ## Team ##
 
-![_Team Photo_](https://drive.google.com/open?id=1Wx0Wijj1jE9oSRXf3m863Q3HbilsZUm8)
+![_Team Photo_](https://ibb.co/kDTUdH)
 
 **Management:** [Jorge Gemas](https://github.com/jorgegh2)
 

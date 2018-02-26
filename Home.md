@@ -9,7 +9,7 @@ In a not too distant future,  the humans have been able to develop the necessary
 
 ## Team ##
 
-![_Team Photo_](https://ibb.co/kDTUdH)
+![_Team Photo_](https://iforo.3djuegos.com/files_foros/7w/7wiy.jpg)
 
 **Management:** [Jorge Gemas](https://github.com/jorgegh2)
 

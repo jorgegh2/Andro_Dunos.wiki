@@ -14,5 +14,6 @@ Andro Dunos was especifically released for the **Neo-Geo**. The **specifications
 * **Memory**: 64 KB of RAM.
 * **Sound**: Yamaha YM2610 chip, which has 15 channels of audio.
 * **Power Consumption**: 8 Watts (although posterior Neo-Geo's consumed 5 Watts only).
+* **Size**: 325 x 237 x 60 mm
 
 ## History of the game ##

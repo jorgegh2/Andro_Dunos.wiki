@@ -3,7 +3,7 @@
 
 There are many different games like this one, such as **R-Type**, **Salamander**, **Gradius**, **Last Resort** and **Axelay**.
 
-In the year **1992**, both **Andro Dunos** and **Axelay** were released. On the one hand, Andro Dunos was released for the **Neo-Geo**. On the other hand, Axelay was released for the **Super Nintendo**.
+In the year **1992**, both **Andro Dunos** and **Axelay** were released. On the one hand, Andro Dunos was released for the **Neo-Geo**. On the other hand, Axelay was released for the **Super Nintendo**. Axelay had a really big impact on the gaming community, because it was relly innovative because of his **lateral side-scrolling** mechanic and amazing graphics. In fact, Axelay's art offered an impressive 3-dimensional feeling that Andro Dunos didn't have. Furthermore, Axelay **wasn't as hard as** it was Andro Dunos, so it could be a bit more relaxing to play.
 
 ## Technical profile ##
 Andro Dunos was especifically released for the **Neo-Geo**. The **specifications** of this videogame console are:

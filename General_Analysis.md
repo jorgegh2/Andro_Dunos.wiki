@@ -3,7 +3,7 @@
 
 There are many different games like this one, such as **R-Type**, **Salamander**, **Gradius**, **Last Resort** and **Axelay**.
 
-In the year 1992, both Andro Dunos and Axelay were released. These two videogames were 
+In the year **1992**, both **Andro Dunos** and **Axelay** were released. On the one hand, Andro Dunos was released for the **Neo-Geo**. On the other hand, Axelay was released for the **Super Nintendo**.
 
 ## Technical profile ##
 Andro Dunos was especifically released for the **Neo-Geo**. The **specifications** of this videogame console are:

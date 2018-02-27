@@ -2,6 +2,7 @@
 
 ### Introduction ###
 1. Initialization screen (weird screen) - lasts 3.00 sec approx.
+![First screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0000.png)
 2. Neo-Geo screen - lasts 7.75 sec approx.
 3. Visco Games - lasts 3.15 sec approx.
 

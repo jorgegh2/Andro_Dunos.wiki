@@ -19,7 +19,7 @@
 
 ![Third screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0002.png)
 
-NOTE: All these images have it's own animations. These are not included in this section, as can be seen. Click [here](https://github.com/jorgegh2/Project1/tree/master/docs/User_Interface) to check out our repository where these images are saved.
+NOTE: All these images have it's own animations. These are not included in this section, as can be seen.
 ### Menus ###
 1. Insert Coin screen, 2 automatically controlled spaceships in-game – 35.25 sec approx.
    * Andro Dunos logo appears at 25.25 sec approx (from Insert Coin screen) – lasts 5.00 sec approx.
@@ -30,5 +30,7 @@ Coin screen and it’s secondary parts, but changing the in-game level.
 
 2. Main Menu screen (if the player inserts a single coin). Maximum credits: 99.
    * If the player inserts more than 1 coin, the text at the middle changes to let the players know they can play together.
+
+IMPORTANT: Click [here](https://github.com/jorgegh2/Project1/tree/master/docs/User_Interface) to check out our repository where these images are saved.
 
 ## HUD Analysis ##

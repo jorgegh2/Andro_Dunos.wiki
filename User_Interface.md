@@ -4,7 +4,9 @@
 1. Initialization screen (weird screen) - lasts 3.00 sec approx.
 ![First screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0000.png)
 2. Neo-Geo screen - lasts 7.75 sec approx.
+![Second screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0001.png)
 3. Visco Games - lasts 3.15 sec approx.
+![Third screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0002.png)
 
 ### Menus ###
 1. Insert Coin screen, 2 automatically controlled spaceships in-game – 35.25 sec approx.

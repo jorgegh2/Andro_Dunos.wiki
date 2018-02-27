@@ -27,7 +27,12 @@ NOTE: All these images have it's own animations. These are not included in this 
 ![Insert Coin screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0003.png)
   
    * Andro Dunos and Visco Games logos will appear at 25.00 sec approx (from Insert Coin screen) – lasts 5.00 sec approx.
-   * Andro Dunos best records – lasts 5.00 sec approx, after Andro Dunos logo in Insert Coin screen.
+
+![Insert Coin screen 2](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0005.png)
+   
+* Andro Dunos best records – lasts 5.00 sec approx, after Andro Dunos logo in Insert Coin screen.
+
+![Insert Coin screen 3](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0006.png)
 
    NOTE: If the Player still doesn’t press the key to insert a coin, a loop is executed and brings the player screen to the Neo-Geo screen, and so on. When it reaches the Insert Coin screen, the background of the in-game gameplay is changed to another one.
 

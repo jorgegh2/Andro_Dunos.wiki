@@ -1,44 +1,44 @@
 ## Workflow of menus ##
 
 ### Introduction ###
-1. Initialization screen (weird screen) - lasts 3.00 sec approx.
+**1. Initialization screen** (weird screen) - lasts 3.00 sec approx.
 
 
 
 ![First screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0000.png)
 
-2. Neo-Geo screen - lasts 7.75 sec approx.
+**2. Neo-Geo screen** - lasts 7.75 sec approx.
 
 
 
 ![Second screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0001.png)
 
-3. Visco Games - lasts 3.15 sec approx.
+**3. Visco Games** - lasts 3.15 sec approx.
 
 
 
 ![Third screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0002.png)
 
-NOTE: All these images have it's own animations. These are not included in this section, as can be seen.
+**NOTE:** All these images have it's own **animations**. These are **not included in this section**, as can be seen.
 
 ### Menus ###
-1. Insert Coin screen, 2 automatically controlled spaceships in-game used as background – 35.00 sec approx.
+**1. Insert Coin screen**, 2 automatically controlled spaceships in-game used as background – 35.00 sec approx.
    
 ![Insert Coin screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0003.png)
   
-   * Andro Dunos and Visco Games logos will appear at 25.00 sec approx (from Insert Coin screen) – lasts 5.00 sec approx.
+   * **Andro Dunos** and **Visco Games** logos will appear at 25.00 sec approx (from Insert Coin screen) – lasts 5.00 sec approx.
 
 ![Insert Coin screen 2](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0005.png)
    
-* Andro Dunos best records – lasts 5.00 sec approx, after Andro Dunos logo in Insert Coin screen.
+* **Andro Dunos best records** – lasts 5.00 sec approx, after Andro Dunos logo in Insert Coin screen.
 
 ![Insert Coin screen 3](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0006.png)
 
-   NOTE: If the Player still doesn’t press the key to insert a coin, a loop is executed and brings the player screen to the Neo-Geo screen, and so on. When it reaches the Insert Coin screen, the background of the in-game gameplay is changed to another one.
+   **NOTE:** If the Player still doesn’t press the key to insert a coin, a loop is executed and brings the player screen to the Neo-Geo screen, and so on. When it reaches the Insert Coin screen, the background of the in-game gameplay is changed to another one.
 
-2. Main Menu screen (if the player inserts a single coin). Maximum credits: 99.
+**2. Main Menu screen** (if the player inserts a single coin). Maximum credits: 99.
    * If the player inserts more than 1 coin, the text at the middle changes to let the players know they can play together.
 
-IMPORTANT: Click [here](https://github.com/jorgegh2/Project1/tree/master/docs/User_Interface) to check out our repository where these images are saved.
+**IMPORTANT:** Click [here](https://github.com/jorgegh2/Project1/tree/master/docs/User_Interface) to check out our repository where these images are saved.
 
 ## HUD Analysis ##

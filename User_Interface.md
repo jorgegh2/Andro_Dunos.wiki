@@ -38,6 +38,7 @@
 
 **2. Main Menu screen** (if the player inserts a single coin). Maximum credits: 99.
    * If the player inserts more than 1 coin, the text at the middle changes to let the players know they can play together.
+
 ![Main menu screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0010.png)
 
 **IMPORTANT:** Click [here](https://github.com/jorgegh2/Project1/tree/master/docs/User_Interface) to check out our repository where these images are stored.

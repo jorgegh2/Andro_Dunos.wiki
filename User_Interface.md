@@ -51,7 +51,7 @@
 
 ![Take-off screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0013.png)
 
-** 5. First level screen**
+**5. First level screen**
    * This screen warns the player that the game is about to start!
 
 ![First level screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/0014.png)

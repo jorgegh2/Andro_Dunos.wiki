@@ -19,19 +19,19 @@ Please note that each hit point of every enemy has been tested with the single s
 
 #### Boss 3 ####
 
-### Stage 4 ###
+### Stage 4: Caven ###
 
 #### Boss 4 ####
 
-### Stage 5 ###
+### Stage 5: Meteorite ###
 
 #### Boss 5 ####
 
-### Stage 6 ###
+### Stage 6: Secret Base ###
 
 #### Boss 6 ####
 
-### Stage 7 ###
+### Stage 7: Core ###
 
 #### Boss 7 ####
 

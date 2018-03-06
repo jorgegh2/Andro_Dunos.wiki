@@ -9,4 +9,4 @@ Please note that each hit point of every enemy has been tested with the single s
 ### Level 4 ##
 |Image|Name|Hit Points|Description|
 |:---:|----|----------|-----------|
-|![Enemy 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%201.png)|Enemy 1|1|-|
+|![Enemy 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%201.png)|:Enemy 1:|:1:|:-:|

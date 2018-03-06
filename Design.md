@@ -8,5 +8,5 @@ When a mysterious alien race, tries to conquer the earth, earthlings must make a
 Please note that each hit point of every enemy has been tested with the single shot weapon, without any power ups.
 ### Level 4 ##
 |Image|Name|Hit Points|Description|
-|:----|:-:|:--------:|:---------:|
+|:---:|:-:|:--------:|:---------:|
 |![Enemy 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%201.png)|Enemy 1|1|-|

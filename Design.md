@@ -6,6 +6,41 @@ When a **mysterious alien race**, tries to **conquer the earth**, **earthlings**
 
 ## Analysis of each level ##
 Please note that each hit point of every enemy has been tested with the single shot weapon, without any power ups.
+
+### Stage 1 ###
+
+#### Boss 1 ####
+
+### Stage 2 ###
+
+#### Boss 2 ####
+
+### Stage 3 ###
+
+#### Boss 3 ####
+
+### Stage 4 ###
+
+#### Boss 4 ####
+
+### Stage 5 ###
+
+#### Boss 5 ####
+
+### Stage 6 ###
+
+#### Boss 6 ####
+
+### Stage 7 ###
+
+#### Boss 7 ####
+
+### FINAL BOSS! ###
+
+### End credits ###
+Congratulations! You now have completed the game. The end credits, where you can see information and names about the creators (Visco Corporation), scroll down until you close the game.
+
+##ignore for now##
 ### Level 4 ##
 |Image|Name|Hit Points|Description|
 |:---:|:-:|:--------:|:---------:|

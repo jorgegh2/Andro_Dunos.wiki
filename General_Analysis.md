@@ -24,7 +24,7 @@ Andro Dunos was especifically released for the **Neo-Geo**. The **specifications
 
 In spite of Visco being the developer of the game, it was distributed by SNK (Shin Nihon Kikaku), a Japanese videogame company founded in **1973** by **Eikichi Kawasaki**. **SNK** has also distributed games such as **Metal Slug**, **Fatal Fury** and **The King of Fighters**. SNK is also the company that developed the Neo-Geo console.   
 
-The game was released for Neo-Geo MVS on June 15 and later, for Neo-Geo AES on July 17. Therefore, it was meant to be played either in your home with the Neo-Geo home console or at the Arcades.   
+The game was **released** for Neo-Geo MVS on **June 15** and later, for Neo-Geo AES on July 17. Therefore, it was meant to be played either **in your home** with the Neo-Geo home console or **at the Arcades**.   
 
 Originally, Andro Dunos weighted **34 Mb**. Thus, being (with Zed Blade) one of the tiniest and most simple shooter games for the Neo Geo. Its **small size**, was a consequence of the graphics and the sound design being rather **simplistic**. But, the meat and potatoes of Andro Dunos resides in its gameplay, delivering a complex, difficult and fun to play experience.  
 

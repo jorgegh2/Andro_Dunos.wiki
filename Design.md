@@ -39,7 +39,12 @@ Please note that each hit point of every enemy has been tested with the single s
 ### Stage 1: The Moon ###
 ![Stage 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Stage_01.png)
 ![Stage 01 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Stage_01_1.png)
+
+The level 1 is the easiest one of all game. Its main focus is for players to get used to the gameplay, controls, items and mechanics. At the start, the player is at the surface of the Moon. Next, the player comes in the interior of a cave. Finally, the spaceship gets out of the cave and reaches again the surface of the moon. The enemies of this level are really weak. It's very easy to dodge their projectiles and destroy them. At the end of the stage 1, there is the first boss. The player will need to beat him in order to reach stage 2.
+
 #### Boss 1 ####
+
+
 
 ### Stage 2: Mechanized Unit ###
 

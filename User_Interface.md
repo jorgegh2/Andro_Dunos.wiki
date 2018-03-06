@@ -59,7 +59,7 @@
 **6. Continue screen**
    * This screen appears when the player dies. However, the player can use credits to revive.
 
-
+![Continue screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Continue.png)
 
 **IMPORTANT:** Click [here](https://github.com/jorgegh2/Project1/tree/master/docs/User_Interface) to check out our repository where these images are stored.
 

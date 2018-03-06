@@ -47,8 +47,15 @@ The level 1 is the easiest one of all game. Its main focus is for players to get
 //TODO
 #### Appareance order of enemies  ####
 
-Wave 1: 4 + 4 enemy 1
-![Enemy 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)
+Wave 1: 4 + 4 + 4 + 4 enemy 1
+
+<img src="https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png" width="30">
+
+Power-up enemy appears
+
+<img src="https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png" width="30">
+
+Wave 2: 
 
 ### Stage 2: Mechanized Unit ###
 

@@ -5,6 +5,12 @@
 When a **mysterious alien race**, tries to **conquer the earth**, **earthlings** must make a **counterattack to defend** their planet. The **technology** has evolved enough to make scientist able to build two very capable **combat spaceships**. Being the last hope of humanity, you are in charge of one of those spaceships, and you mission (should you choose to accept it) is to **eliminate as many aliens as possible** with all their command centres and bases.
 
 ## Analysis of each level ##
+
+### Items ###
+
+* **Bonus item:** There are seven bonus item in every level. When a level is finished, the player will get 1000 points for every bonus item picked up. If the player picks them all (7 in total), the weapon and its specs will be 1-leveled up, as a prefect bonus reward.
+* **:**
+
 Please note that each hit point of every enemy has been tested with the single shot weapon, without any power ups.
 
 ### Stage 1: The Moon ###

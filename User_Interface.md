@@ -61,6 +61,14 @@
 
 ![Continue screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Continue.png)
 
+**7. Game Over screen**
+
+![Game Over screen]()
+
+![Name input]()
+
+![Best score after]()
+
 **IMPORTANT:** Click [here](https://github.com/jorgegh2/Project1/tree/master/docs/User_Interface) to check out our repository where these images are stored.
 
 ## HUD Analysis ##

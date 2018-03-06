@@ -7,15 +7,15 @@ When a **mysterious alien race**, tries to **conquer the earth**, **earthlings**
 ## Analysis of each level ##
 Please note that each hit point of every enemy has been tested with the single shot weapon, without any power ups.
 
-### Stage 1 ###
+### Stage 1: The Moon ###
 
 #### Boss 1 ####
 
-### Stage 2 ###
+### Stage 2: Mechanized Unit ###
 
 #### Boss 2 ####
 
-### Stage 3 ###
+### Stage 3: Alien ###
 
 #### Boss 3 ####
 

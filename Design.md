@@ -59,9 +59,11 @@ Wave 2: 3 + 3 + 3 + 6 + 3 + 3 enemy 2
 
 ![Enemy 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2002.png)
 
-2 Shots Launcher + 1 Enemy 3 Launcher (4 enemy 3 appear)
+2 Shots Launcher + 1 Enemy 3 Launcher (launches four enemy 3)
 
 ![Shots Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher.png)
+![Enemy 03 Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)
+![Enemy 03](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2003.png)
 
 ### Stage 2: Mechanized Unit ###
 

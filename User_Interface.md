@@ -63,11 +63,11 @@
 
 **7. Game Over screen**
 
-![Game Over screen]()
+![Game Over screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Game%20Over.png)
 
-![Name input]()
+![Name input](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Insert%20name.png)
 
-![Best score after]()
+![Best score after](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Score%20after%20game.png)
 
 **IMPORTANT:** Click [here](https://github.com/jorgegh2/Project1/tree/master/docs/User_Interface) to check out our repository where these images are stored.
 

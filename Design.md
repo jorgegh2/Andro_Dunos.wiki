@@ -10,15 +10,18 @@ Please note that each hit point of every enemy has been tested with the single s
 |Image|Name|Hit Points|Description|
 |:---:|:-:|:--------:|:---------:|
 |![Enemy 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%201.png)|Enemy 1|1|-|
-|[Enemy 2]()||||
-|[Enemy 3]()||||
-|[Enemy 4]()||||
-|[Enemy 5]()||||
-|[Enemy 6]()||||
-|[Enemy 7]()||||
-|[Enemy 8]()||||
-|[Enemy 9]()||||
-|[Enemy 10]()||||
-|[Enemy 10]()||||
-|[Enemy 10]()||||
-|[Enemy 10]()||||
+|![Enemy 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%202.png)|Enemy 2|1|-|
+|![Enemy 3](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%203.png)|Enemy 3|1|-|
+|![Enemy 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%204.png)|Enemy 4|1|-|
+|![Enemy 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%205.png)|Enemy 5|1|-|
+|![Enemy 6](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%206.png)|Enemy 6|1|-|
+|![Enemy 7](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%207.png)|Enemy 7|1|-|
+|![Enemy 8](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%208.png)|Enemy 8|1|-|
+|![Enemy 9](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%209.png)|Enemy 9|1|-|
+|![Enemy 10]()|Enemy 10|1|-|
+|![Enemy 11]()|Enemy 11|1|-|
+|![Enemy 12]()|Enemy 12|1|-|
+|![Enemy 13]()|Enemy 13|1|-|
+|![Enemy 14]()|Enemy 14|1|-|
+|![Enemy 15]()|Enemy 15|1|-|
+|![Enemy 16]()|Enemy 16|1|-|

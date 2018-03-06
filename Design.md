@@ -12,24 +12,24 @@ Please note that each hit point of every enemy has been tested with the single s
 |![Enemy 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%201.png)|Enemy 1|1|-|
 |![Enemy 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%202.png)|Enemy 2|1|-|
 |![Enemy 3](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%203.png)|Enemy 3|1|-|
-|![Enemy 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%204.png)|Enemy 4|1|-|
+|![Enemy 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%204.png)|Enemy 4|3|-|
 |![Enemy 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%205.png)|Enemy 5|1|-|
 |![Enemy 6](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%206.png)|Enemy 6|1|-|
 |![Enemy 7](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%207.png)|Enemy 7|1|-|
 |![Enemy 8](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%208.png)|Enemy 8|1|-|
 |![Enemy 9](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%209.png)|Enemy 9|1|-|
-|![Enemy 10](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2010.png)|Enemy 10|1|-|
+|![Enemy 10](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2010.png)|Enemy 10|4|-|
 |![Enemy 11](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2011.png)|Enemy 11|1|-|
 |![Enemy 12](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2012.png)|Enemy 12|1|-|
 |![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2013.png)|Enemy 13|1|-|
 |![Enemy 14](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2014.png)|Enemy 14|1|-|
-|![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2015.png)|Enemy 15|1|-|
+|![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2015.png)|Enemy 15|2|-|
 |![Enemy 16](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2016.png)|Enemy 16|1|-|
 |![Mini turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20turret.png)|Enemy 1|1|-|
 |![Shots launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/shots%20launcher.png)|Enemy 1|1|-|
 |![Missile launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/missile%20launcher.png)|Enemy 1|1|-|
 |![Enemy 1 launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%201%20launcher.png)|Enemy 1|1|-|
-|![Boss](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/boss.png)|Enemy 1|1|-|
-|![Boss ability](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/boss%20ability.png)|Enemy 1|1|-|
-|![Mini boss 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20boss%201.png)|Enemy 1|1|-|
-|![Mini boss 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20boss%202.png)|Enemy 1|1|-|
+|![Boss](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/boss.png)|Enemy 1|240|-|
+|![Boss ability](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/boss%20ability.png)|Enemy 1|-|-|
+|![Mini boss 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20boss%201.png)|Enemy 1|50|-|
+|![Mini boss 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20boss%202.png)|Enemy 1|-|-|

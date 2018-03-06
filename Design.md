@@ -10,12 +10,15 @@ Please note that each hit point of every enemy has been tested with the single s
 |Image|Name|Hit Points|Description|
 |:---:|:-:|:--------:|:---------:|
 |![Enemy 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%201.png)|Enemy 1|1|-|
-|[]()||||
-|[]()||||
-|[]()||||
-|[]()||||
-|[]()||||
-|[]()||||
-|[]()||||
-|[]()||||
-|[]()||||
+|[Enemy 2]()||||
+|[Enemy 3]()||||
+|[Enemy 4]()||||
+|[Enemy 5]()||||
+|[Enemy 6]()||||
+|[Enemy 7]()||||
+|[Enemy 8]()||||
+|[Enemy 9]()||||
+|[Enemy 10]()||||
+|[Enemy 10]()||||
+|[Enemy 10]()||||
+|[Enemy 10]()||||

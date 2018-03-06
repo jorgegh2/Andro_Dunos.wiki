@@ -63,12 +63,15 @@
 
 **7. Game Over screen**
    * This screen appears when the "Continue screen" counter reaches 0 and stops. This means the current game is over.
+
 ![Game Over screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Game%20Over.png)
 
 * If the player had a good score, it is given the option to write his/her correspondent name. Only three characters allowed.
+
 ![Name input](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Insert%20name.png)
 
 * Here the player can see the best scores.
+
 ![Best score after](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Score%20after%20game.png)
 
 **IMPORTANT:** Click [here](https://github.com/jorgegh2/Project1/tree/master/docs/User_Interface) to check out our repository where these images are stored.

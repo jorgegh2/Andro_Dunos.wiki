@@ -49,13 +49,19 @@ The level 1 is the easiest one of all game. Its main focus is for players to get
 
 Wave 1: 4 + 4 + 4 + 4 enemy 1
 
-<img src="https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png" width="30">
+![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)
 
 Power-up enemy appears
 
-<img src="https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png" width="30">
+![Enemy Power Up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)
 
-Wave 2: 
+Wave 2: 3 + 3 + 3 + 6 + 3 + 3 enemy 2
+
+![Enemy 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2002.png)
+
+2 Shots Launcher + 1 Enemy 3 Launcher (4 enemy 3 appear)
+
+![Shots Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher.png)
 
 ### Stage 2: Mechanized Unit ###
 

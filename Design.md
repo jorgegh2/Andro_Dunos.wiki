@@ -28,7 +28,7 @@ Please note that each hit point of every enemy has been tested with the single s
 |![Mini turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20turret.png)|Enemy 1|1|-|
 |![Shots launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/shots%20launcher.png)|Enemy 1|1|-|
 |![Missile launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/missile%20launcher.png)|Enemy 1|1|-|
-|![Enemy 1 launcher[(https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%201%20launcher.png)|Enemy 1|1|-|
+|![Enemy 1 launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%201%20launcher.png)|Enemy 1|1|-|
 |![Boss](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/boss.png)|Enemy 1|1|-|
 |![Boss ability](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/boss%20ability.png)|Enemy 1|1|-|
 |![Mini boss 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20boss%201.png)|Enemy 1|1|-|

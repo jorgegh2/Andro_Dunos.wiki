@@ -20,11 +20,11 @@ Andro Dunos was especifically released for the **Neo-Geo**. The **specifications
 
 ## History of the game ##
 
-Andro Dunos was released in 1992 by Visco Corporation, a Japanese software company founded in 1982 by Akiyama Tetsuo. It was launched for the Neo-Geo home console and, although Visco also developed for Arcades, the NES and the Nintendo 94. Nowadays they aren’t releasing for video consoles anymore, and they are manufacturing slot machines for casinos.   
+Andro Dunos was released in 1992 by Visco Corporation, a Japanese software company founded in 1982 by Akiyama Tetsuo. It was launched for the Neo-Geo home console. Even though Visco used to develope for Arcades, the NES and the Nintendo 94, nowadays they are not releasing for video consoles anymore, they are manufacturing slot machines for casinos.   
 
 In spite of Visco being the developer of the game, it was distributed by SNK (Shin Nihon Kikaku), a Japanese videogame company founded in 1973 by Eikichi Kawasaki. SNK has also distributed games such as metal Slug, Fatal Fury and The King of Fighters. SNK is also the company that developed the Neo-Geo console.   
 
 The game was released for Neo-Geo MVS on June 15 and later, for Neo-Geo AES on July 17. Therefore, it was meant to be played either in your home with the Neo-Geo home console or at the Arcades.   
 
-Originally the Andro Dunos weighted 34 Mb. Thus, being (with Zed Blade) one of the tiniest and most simple shooter games for the Neo Geo. This affected the graphics and the sound design, making them rather simplistic. But, the meat and potatoes of Andro Dunos is its gameplay, delivering a complex, difficult and fun to play experience.  
+Originally, Andro Dunos weighted 34 Mb. Thus, being (with Zed Blade) one of the tiniest and most simple shooter games for the Neo Geo. Its small size, was a consequence of the graphics and the sound design being rather simplistic. But, the meat and potatoes of Andro Dunos resides in its gameplay, delivering a complex, difficult and fun to play experience.  
 

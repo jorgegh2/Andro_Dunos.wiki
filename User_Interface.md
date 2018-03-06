@@ -73,3 +73,10 @@
 
 ## HUD Analysis ##
 ![HUD](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/HUD.png)
+
+* **Player 1 score:** current score of the player 1.
+* **Player 2 score:** current score of the player 2. If there is no player 2, it stays at zero.
+* **Weapon type:** The player can change its weapon 4 times. It can be powered up by picking up the power-ups.
+* **Lives:** number of lives that the player has. It starts at three lives. If the player loses all his lives, it will be needed to use a credit to continue.
+* **Weapon state:** **First state:** secondary weapon change. For example, the laser. **Second state:** projectiles that follow the enemies automatically. **Third state:** shields.
+

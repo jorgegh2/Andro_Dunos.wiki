@@ -13,11 +13,19 @@ When a **mysterious alien race**, tries to **conquer the earth**, **earthlings**
 
    * **1. S:** This power-up levels up the main weapon and unlocks the Superattack slot in order to execute it.
    
+      ![S](https://github.com/jorgegh2/Project1/blob/master/docs/Items/pickup_s_verified.png)
+
    * **2. B:** This power-up levels up the first spec (secondary weapon). The player can now use this first spec.
    
+      ![B](https://github.com/jorgegh2/Project1/blob/master/docs/Items/pickup_b_verified.png)
+
    * **3. M:** This power-up levels up the second spec (missile launch). The player can now use this second spec. 
   
+      ![M](https://github.com/jorgegh2/Project1/blob/master/docs/Items/pickup_m_verified.png)
+
    * **4. U:** This power-up levels up the third spec (shield). The player can now use this third spec.
+
+      ![U](https://github.com/jorgegh2/Project1/blob/master/docs/Items/pickup_u_verified.png)
 
 Please note that each hit point of every enemy has been tested with the single shot weapon, without any power ups.
 

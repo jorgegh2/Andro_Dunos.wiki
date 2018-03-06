@@ -78,5 +78,8 @@
 * **Player 2 score:** current score of the player 2. If there is no player 2, it stays at zero.
 * **Weapon type:** The player can change its weapon 4 times. It can be powered up by picking up the power-ups.
 * **Lives:** number of lives that the player has. It starts at three lives. If the player loses all his lives, it will be needed to use a credit to continue.
-* **Weapon state:** **First state:** secondary weapon change. For example, the laser. **Second state:** projectiles that follow the enemies automatically. **Third state:** shields.
-
+* **Weapon specs:** **First spec:** secondary weapon change. For example, the laser. **Second spec:** projectiles that follow the enemies automatically. **Third spec:** shields.
+* **Weapon state:** If the player picks up the Superattack power-up, the spaceship will be able to do a Superattack. The weapon state bar has to be filled up from left to right in order to do the Superattack.
+* **Best score:** Highest score achieved in the game.
+* **Player 2 join option:** Whenever a second players wants to join, an additional credit will be needed. If there are enough coins, the second player will need to just press the optimum button to join.
+* **Total coins:** Total amount of credits or coins.

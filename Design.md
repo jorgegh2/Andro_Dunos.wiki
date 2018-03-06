@@ -11,6 +11,7 @@ When a **mysterious alien race**, tries to **conquer the earth**, **earthlings**
 * **Bonus item:** There are seven bonus item in every level. When a level is finished, the player will get 1000 points for every bonus item picked up. If the player picks them all (7 in total), the weapon and its specs will be 1-leveled up, as a prefect bonus reward.
    
    ![Bonus](https://github.com/jorgegh2/Project1/blob/master/docs/Items/bonus_verified.png)
+
 * **Power-up:** During each level, there are various power-ups. There are 4 power-up types in total. These are:
 
    * **1. S:** This power-up levels up the main weapon and unlocks the Superattack slot in order to execute it.
@@ -28,6 +29,10 @@ When a **mysterious alien race**, tries to **conquer the earth**, **earthlings**
    * **4. U:** This power-up levels up the third spec (shield). The player can now use this third spec.
 
       ![U](https://github.com/jorgegh2/Project1/blob/master/docs/Items/pickup_u_verified.png)
+
+* **1-UP!:** During the gameplay, there are several of 1-UPS!. This item increments the value of lives by 1. So, we could say it adds 1 live to the player.
+
+   ![1UP](https://github.com/jorgegh2/Project1/blob/master/docs/Items/level_up_verified.png)
 
 Please note that each hit point of every enemy has been tested with the single shot weapon, without any power ups.
 

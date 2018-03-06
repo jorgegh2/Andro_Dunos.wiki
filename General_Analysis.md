@@ -18,6 +18,8 @@ Andro Dunos was especifically released for the **Neo-Geo**. The **specifications
 * **Power Consumption**: 8 Watts (although posterior Neo-Geo's consumed 5 Watts only).
 * **Size**: 325 x 237 x 60 mm
 
+![Neo Geo](https://github.com/jorgegh2/Project1/blob/master/docs/misc./neo-geo-aes-console-set.png)
+
 ## History of the game ##
 
 **Andro Dunos** was released in **1992** by **Visco Corporation**, a japanese software company **founded in 1982** by **Akiyama Tetsuo**. It was launched for the **Neo-Geo** home console. Even though Visco used to develope for Arcades, the NES and the Nintendo 94, nowadays they are not releasing for video consoles anymore, they are manufacturing slot machines for casinos.   

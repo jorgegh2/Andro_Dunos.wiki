@@ -9,7 +9,7 @@ When a **mysterious alien race**, tries to **conquer the earth**, **earthlings**
 ### Items ###
 
 * **Bonus item:** There are seven bonus item in every level. When a level is finished, the player will get 1000 points for every bonus item picked up. If the player picks them all (7 in total), the weapon and its specs will be 1-leveled up, as a prefect bonus reward.
-   ![Bonus](https://github.com/jorgegh2/Project1/blob/master/docs/Items/bonus.png)
+   ![Bonus](https://github.com/jorgegh2/Project1/blob/master/docs/Items/bonus_verified.png)
 * **Power-up:** During each level, there are various power-ups. There are 4 power-up types in total. These are:
 
    * **1. S:** This power-up levels up the main weapon and unlocks the Superattack slot in order to execute it.

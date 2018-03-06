@@ -44,7 +44,8 @@ The level 1 is the easiest one of all game. Its main focus is for players to get
 
 #### Boss 1 ####
 
-
+//TODO
+#### Appareance order of enemies  ####
 
 ### Stage 2: Mechanized Unit ###
 

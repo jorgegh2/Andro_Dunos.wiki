@@ -53,7 +53,7 @@ Wave 1: 4 + 4 + 4 + 4 enemy 1
 
 Power-up enemy appears
 
-<img src="https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png" width="30">
+<img src="" width="30">
 
 Wave 2: 
 

@@ -51,7 +51,7 @@ Wave 1: 4 + 4 + 4 + 4 enemy 1
 
 ![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)
 
-Power-up enemy appears
+Enemy Power-up appears
 
 ![Enemy Power Up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)
 
@@ -64,6 +64,28 @@ Wave 2: 3 + 3 + 3 + 6 + 3 + 3 enemy 2
 ![Shots Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher.png)
 ![Enemy 03 Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)
 ![Enemy 03](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2003.png)
+
+Wave 3: 4 enemy 4
+
+![Enemy 04](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2004.png)
+
+Enemy Power-up appears
+
+![Enemy Power Up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)
+
+Wave 4: 4 enemy 5
+
+![Enemy 05](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2005.png)
+
+Wave 5: 5 enemy 6
+
+![Enemy 06](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2006.png)
+
+Enemy Power-up appears
+
+![Enemy Power Up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)
+
+
 
 ### Stage 2: Mechanized Unit ###
 

@@ -87,7 +87,7 @@ This is the Level 1 boss. The objective is to destroy the central part of the bo
 Congratulations! You now have completed the game. The end credits, where you can see information and names about the creators (Visco Corporation), scroll down until you close the game.
 
 ## List of enemies ##
-|Image|Name|Hit points|Quantity|Appears in level...|Description|
+|Image|Name|Hit points|Quantity|Appears in level...|Observations|
 |:---:|:--:|:--------:|:------:|:-----------:|:---------:|
 |![Enemy Power-up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)|Enemy Power-up|1|1|All levels|If hitted, it leaves a Power-up item|
 |![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)|Enemy 1|1|4|1|test|

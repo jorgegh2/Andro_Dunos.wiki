@@ -115,7 +115,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Shots Launcher 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher_02.png)|Shots Launcher 2|3|1|1|test|
 |![Vertical Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Vertical_Launcher.png)|Vertical Launcher|10|1|1|test|
 
-##ignore for now##
+##ignore the following##
 ### Level 4 ##
 |Image|Name|Hit Points|Description|
 |:---:|:-:|:--------:|:---------:|

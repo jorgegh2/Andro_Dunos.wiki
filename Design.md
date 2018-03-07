@@ -42,6 +42,8 @@ Please note that each hit point of every enemy has been tested with the single s
 
 The level 1 is the easiest one of all game. Its main focus is for players to get used to the gameplay, controls, items and mechanics. At the start, the player is at the surface of the Moon. Next, the player comes in the interior of a cave. Finally, the spaceship gets out of the cave and reaches again the surface of the moon. The enemies of this level are really weak. It's very easy to dodge their projectiles and destroy them. At the end of the stage 1, there is the first boss. The player will need to beat him in order to reach stage 2.
 
+**DIFFICULTY:** VERY EASY
+
 #### Boss 1 ####
 
 //TODO
@@ -171,6 +173,17 @@ The level 1 is the easiest one of all game. Its main focus is for players to get
 
 ### End credits ###
 Congratulations! You now have completed the game. The end credits, where you can see information and names about the creators (Visco Corporation), scroll down until you close the game.
+
+## List of enemies ##
+|Image|Name|Hit points|Quantity|Appears in level...|Description|
+|:---:|:--:|:--------:|:------:|:-----------:|:---------:|
+|![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)|Enemy 1|1|4|1|test|
+|||||||
+|||||||
+|||||||
+|||||||
+|||||||
+|||||||
 
 ##ignore for now##
 ### Level 4 ##

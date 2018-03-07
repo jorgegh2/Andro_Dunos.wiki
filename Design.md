@@ -52,7 +52,7 @@ This is the Level 1 boss. The objective is to destroy the central part of the bo
 
 **Estimated HP:** 100
 
-**Special ability:** The boss invokes two enemies. They only have 1 HP and they don't shot, just run after you to reach you and destroy the player.
+**Special ability:** The boss invokes two enemies. They only have 1 HP and they don't shot, just run after you to reach you and destroy the player. It is only used when the player still hasn't killed the boss in a long period of time.
 ![Boss 1 SA](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Boss_SA.png)
 
 **Difficulty:** Very easy
@@ -70,14 +70,14 @@ Things start to get a little bit difficult at this stage. There will be ney enem
 
 ![Boss 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Boss%202.png)
 
+Well, here we are, with the level 2 boss. This boss is quite easy. He shots fast spheres, but they are predictable. Be careful with the set of walls; if you touch them, you get destroyed!
+
 **Estimated HP:** 100
 
-**Special ability:** The boss invokes two enemies. They only have 1 HP and they don't shot, just run after you to reach you and destroy the player.
+**Special ability:** The boss invokes two enemies. They only have 1 HP and they don't shot, just run after you to reach you and destroy the player. It is only used when the player still hasn't killed the boss in a long period of time.
 ![Boss 1 SA](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Boss_SA.png)
 
 **Difficulty:** Easy
-
-Well, here we are, with the level 2 boss. This boss is quite easy. He shots fast spheres, but they are predictable. Be careful with the set of walls; if you touch them, you get destroyed!
 
 ### Stage 3: Alien ###
 

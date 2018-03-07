@@ -45,47 +45,35 @@ The level 1 is the easiest one of all game. Its main focus is for players to get
 #### Boss 1 ####
 
 //TODO
-#### Appareance order of enemies  ####
+#### Enemies of this level ####
 
-Wave 1: 4 + 4 + 4 + 4 enemy 1
+* Enemy 1 
 
-![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)
+   ![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)
 
-Enemy Power-up appears
+* Enemy 2
 
-![Enemy Power Up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)
+   ![Enemy 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2002.png)
 
-Wave 2: 3 + 3 + 3 + 6 + 3 + 3 enemy 2
+* Enemy 3
 
-![Enemy 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2002.png)
+   ![Enemy 03](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2003.png)
 
-2 Shots Launcher + 1 Enemy 3 Launcher (launches four enemy 3)
+* Enemy 4
 
-![Shots Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher.png)
-![Enemy 03 Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)
-![Enemy 03](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2003.png)
+   ![Enemy 04](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2004.png)
 
-Wave 3: 4 enemy 4
+* Enemy 5
 
-![Enemy 04](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2004.png)
+   ![Enemy 05](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2005.png)
 
-Enemy Power-up appears
+* Enemy 6
 
-![Enemy Power Up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)
+   ![Enemy 06](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2006.png)
 
-Wave 4: 4 enemy 5
+* Enemy 7
 
-![Enemy 05](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2005.png)
-
-Wave 5: 5 enemy 6
-
-![Enemy 06](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2006.png)
-
-Enemy Power-up appears
-
-![Enemy Power Up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)
-
-
+   ![Enemy 07](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2007.png)
 
 ### Stage 2: Mechanized Unit ###
 

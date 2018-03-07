@@ -55,6 +55,8 @@ This is the Level 1 boss. The objective is to destroy the central part of the bo
 **Special ability:** The boss invokes two enemies. They only have 1 HP and they don't shot, just run after you to reach you and destroy the player.
 ![Boss 1 SA](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Boss_SA.png)
 
+**Difficulty:** Very easy
+
 ### Stage 2: Mechanized Unit ###
 
 #### Boss 2 ####

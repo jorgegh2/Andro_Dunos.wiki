@@ -188,13 +188,20 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 09](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2009.png)|Enemy 9|1, 2|7, 3|1|test|
 |![Enemy 10](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2010.png)|Enemy 10|10|1|1|test|
 |![Enemy 11](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2011.png)|Enemy 11|2|3|1|test|
-|![Enemy 12](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2012.png)|Enemy 12|||||
-|![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2013.png)|Enemy 13|||||
-|![Enemy 14](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2014.png)|Enemy 14|||||
-|![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2015.png)|Enemy 15|||||
-|![Enemy 16](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2016.png)|Enemy 16|||||
-
-
+|![Enemy 12](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2012.png)|Enemy 12|2|4|1|test|
+|![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2013.png)|Enemy 13|1|4|1|test|
+|![Enemy 14](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2014.png)|Enemy 14|40|1|1|Spawns six enemy 15|
+|![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2015.png)|Enemy 15|1|6|1|test|
+|![Enemy 16](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2016.png)|Enemy 16|1|4|1|test|
+|![Enemy 17](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2017.png)|Enemy 17|10|1|1|tst|
+|![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|||||
+|![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher||||test|
+|![Enemy 03 Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy 3 Launcher||||Launches 4 enemy 3|
+|![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png)|Mini Turret||||test|
+|![Shots Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher.png)|Shots Launcher||||test|
+|![Shots Launcher 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher_02.png)|Shots Launcher 2||||test|
+|![Vertical Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Vertical_Launcher.png)|Vertical Launcher||||test|
+|![Enemy Power-up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)|Enemy Power-up||||test|
 
 ##ignore for now##
 ### Level 4 ##

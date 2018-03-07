@@ -67,7 +67,8 @@ This is the Level 1 boss. The objective is to destroy the central part of the bo
 
 **Estimated HP:** 
 
-**Special ability:**
+**Special ability:** The boss invokes two enemies. They only have 1 HP and they don't shot, just run after you to reach you and destroy the player.
+![Boss 1 SA](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Boss_SA.png)
 
 **Difficulty:** Easy
 

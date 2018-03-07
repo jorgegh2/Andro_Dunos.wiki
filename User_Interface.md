@@ -74,8 +74,6 @@
 
 ![Best score after](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Score%20after%20game.png)
 
-**IMPORTANT:** Click [here](https://github.com/jorgegh2/Project1/tree/master/docs/User_Interface) to check out our repository where these images are stored.
-
 ## HUD Analysis ##
 ![HUD](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/HUD.png)
 
@@ -88,3 +86,6 @@
 * **Best score:** Highest score achieved in the game.
 * **Player 2 join option:** Whenever a second players wants to join, an additional credit will be needed. If there are enough coins, the second player will need to just press the optimum button to join.
 * **Total coins:** Total amount of credits or coins.
+
+
+**IMPORTANT:** Click [here](https://github.com/jorgegh2/Project1/tree/master/docs/User_Interface) to check out our repository where these images are stored.

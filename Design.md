@@ -59,7 +59,19 @@ This is the Level 1 boss. The objective is to destroy the central part of the bo
 
 ### Stage 2: Mechanized Unit ###
 
+**DIFFICULTY:** EASY
+
 #### Boss 2 ####
+
+![Boss 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Boss%202.png)
+
+**Estimated HP:** 
+
+**Special ability:**
+
+**Difficulty:** Easy
+
+Well, here we are, with the level 2 boss. This boss is quite easy. He shots fast spheres, but they are predictable. Be careful with the set of walls; if you touch them, you get destroyed!
 
 ### Stage 3: Alien ###
 

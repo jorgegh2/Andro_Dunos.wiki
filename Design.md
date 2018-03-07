@@ -131,6 +131,18 @@ The level 1 is the easiest one of all game. Its main focus is for players to get
 
    ![Enemy 16](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2016.png)
 
+* Vertical Launcher
+
+   ![Vertical Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Vertical_Launcher.png)
+
+* Edge Launcher
+
+   ![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)
+
+* Enemy 17
+
+   ![Enemy 17](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2017.png)
+
 ### Stage 2: Mechanized Unit ###
 
 #### Boss 2 ####

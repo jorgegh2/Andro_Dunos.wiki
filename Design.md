@@ -46,7 +46,14 @@ The level 1 is the easiest one of all game. Its main focus is for players to get
 
 #### Boss 1 ####
 
-//TODO
+![Boss 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Boss%201.png)
+
+This is the Level 1 boss. The objective is to destroy the central part of the boss. The bad news: it has four protectors that doesn't allow the player hit the boss. The good news: the boss can't shot without quitting his protectors, so whenever he does it, just shot him!
+
+**Estimated HP:** 100
+
+**Special ability:** The boss invokes two enemies. They only have 1 HP and they don't shot, just run after you to reach you and destroy the player.
+![Boss 1 SA](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Boss_SA.png)
 
 ### Stage 2: Mechanized Unit ###
 

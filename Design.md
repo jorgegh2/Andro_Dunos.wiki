@@ -59,13 +59,18 @@ This is the Level 1 boss. The objective is to destroy the central part of the bo
 
 ### Stage 2: Mechanized Unit ###
 
+![Stage 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Stage_02.png)
+![Stage 02 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Stage_02_2.png)
+
+Things start to get a little bit difficult at this stage. There will be ney enemy types, more shots, more chaos. Just shot as fast as you can, aim, and dodge all the incoming shots! It is expected to use some credits at this level, so get ready. Remember to change the weapon type to the optimal one in order to get better results.
+
 **DIFFICULTY:** EASY
 
 #### Boss 2 ####
 
 ![Boss 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Boss%202.png)
 
-**Estimated HP:** 
+**Estimated HP:** 100
 
 **Special ability:** The boss invokes two enemies. They only have 1 HP and they don't shot, just run after you to reach you and destroy the player.
 ![Boss 1 SA](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Boss_SA.png)
@@ -115,10 +120,10 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 10](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2010.png)|Enemy 10|10|1|1|test|
 |![Enemy 11](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2011.png)|Enemy 11|2|3|1, 2|test|
 |![Enemy 12](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2012.png)|Enemy 12|2|4|1|test|
-|![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2013.png)|Enemy 13|1|4|1|test|
+|![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2013.png)|Enemy 13|1|4|1|They appear and leave, without shooting|
 |![Enemy 14](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2014.png)|Enemy 14|40|1|1|Spawns six Enemy 15|
 |![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2015.png)|Enemy 15|1|6|1|test|
-|![Enemy 16](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2016.png)|Enemy 16|1|4|1|It doesn't shoot|
+|![Enemy 16](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2016.png)|Enemy 16|1|4|1|They appear and leave, without shooting|
 |![Enemy 17](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2017.png)|Enemy 17|10|1|1|test|
 |![Enemy 18](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2018.png)|Enemy 18|2|3|2|test|
 |![Enemy 19](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2019.png)|Enemy 19|5|1|2|test|

@@ -87,6 +87,18 @@ The level 1 is the easiest one of all game. Its main focus is for players to get
 
    ![Enemy 10](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2010.png)
 
+* Enemy 11
+
+   ![Enemy 11](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2011.png)
+
+* Mini Turret
+
+   ![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png) 
+
+* Big Turret
+
+   ![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png) 
+
 ### Stage 2: Mechanized Unit ###
 
 #### Boss 2 ####

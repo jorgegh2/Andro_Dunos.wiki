@@ -136,7 +136,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 23](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2023.png)|Enemy 23|4|Variates|3|No shooting|
 |![Enemy 24](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2024.png)|Enemy 24|1|Variates|3|No shooting. The player can only kill him when it reaches its max size|
 |![Enemy 25](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2025.png)|Enemy 25|2|Variates|Variates|No shooting|
-|![Enemy 26](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2026.png)|Enemy 26|Unshotable|1|3|No shooting|
+|![Enemy 26](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2026.png)|Enemy 26|10|1|3|No shooting|
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
 |![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1|Launches four Enemy 3 in Level 1 and Level 2, four Enemy 5 in Level 2|

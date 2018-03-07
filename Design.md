@@ -108,7 +108,7 @@ Well, here we are, with the level 2 boss. This boss is quite easy. He shots fast
 Congratulations! You now have completed the game. The end credits, where you can see information and names about the creators (Visco Corporation), scroll down until you close the game.
 
 ## List of enemies ##
-|Image|Name|Hit points|Quantity|Appears in level...|Observations|
+|Image|Name|Hit points|Quantity|Appears in level...|Important features|
 |:---:|:--:|:--------:|:------:|:-----------:|:---------:|
 |![Enemy Power-up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)|Enemy Power-up|1|1|All levels|If hitted, it leaves a Power-up item|
 |![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)|Enemy 1|1|4|1, 2|test|
@@ -130,6 +130,8 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 17](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2017.png)|Enemy 17|10|1|1|test|
 |![Enemy 18](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2018.png)|Enemy 18|2|3|2|test|
 |![Enemy 19](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2019.png)|Enemy 19|5|1|2|test|
+|![Enemy 20](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2020.png)|Enemy 19|1|4, 6|3|No shooting|
+|![Enemy 21](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2021.png)|Enemy 19|2|1|3|No shooting|
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
 |![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1|Launches four Enemy 3 in Level 1 and Level 2, four Enemy 5 in Level 2|

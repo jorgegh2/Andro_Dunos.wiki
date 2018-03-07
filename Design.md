@@ -117,6 +117,8 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Shots Launcher 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher_02.png)|Shots Launcher 2|3|1|1, 2|test|
 |![Vertical Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Vertical_Launcher.png)|Vertical Launcher|10|1|1|test|
 |![Absorber](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Absorber.png)|Absorber|7|1|2|test|
+|![Gun](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Gun.png)|Gun|2|1|2|test|
+|![Mini boss lvl 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Mini_boss_lvl_2.png)|Mini boss Level 2|180|1|2|Fast and unexpected movements|
 
 ##ignore the following##
 ### Level 4 ##

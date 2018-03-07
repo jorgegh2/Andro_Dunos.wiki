@@ -81,6 +81,9 @@ Well, here we are, with the level 2 boss. This boss is quite easy. He shots fast
 
 ### Stage 3: Alien ###
 
+![Stage 03](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Stage_03.png)
+![Stage 03 3](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Stage_03_3.png)
+
 #### Boss 3 ####
 
 ### Stage 4: Caven ###

@@ -107,6 +107,30 @@ The level 1 is the easiest one of all game. Its main focus is for players to get
 
    ![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2013.png)
 
+* Enemy 3 Launcher
+
+   ![Enemy 03 Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)
+
+* Shots Launcher
+
+   ![Shots Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher.png)
+
+* Shots Launcher 2
+
+   ![Shots Launcher 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher_02.png)
+
+* Enemy 14
+
+   ![Enemy 14](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2014.png)
+
+* Enemy 15
+
+   ![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2015.png)
+
+* Enemy 16
+
+   ![Enemy 16](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2016.png)
+
 ### Stage 2: Mechanized Unit ###
 
 #### Boss 2 ####

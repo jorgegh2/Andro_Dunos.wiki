@@ -75,6 +75,18 @@ The level 1 is the easiest one of all game. Its main focus is for players to get
 
    ![Enemy 07](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2007.png)
 
+* Enemy 8
+
+   ![Enemy 8](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2008.png)
+
+* Enemy 9
+
+   ![Enemy 9](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2009.png)
+
+* Enemy 10
+
+   ![Enemy 10](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2010.png)
+
 ### Stage 2: Mechanized Unit ###
 
 #### Boss 2 ####

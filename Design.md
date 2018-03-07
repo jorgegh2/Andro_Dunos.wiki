@@ -133,7 +133,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 20](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2020.png)|Enemy 20|1|4, 6|3|No shooting|
 |![Enemy 21](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2021.png)|Enemy 21|4|1|3|No shooting|
 |![Enemy 22](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2022.png)|Enemy 22|5|1|3|No shooting|
-|![Enemy 23](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2023.png)|Enemy 23|1 checkkkk|Variates|3|No shooting|
+|![Enemy 23](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2023.png)|Enemy 23|4|Variates|3|No shooting|
 |![Enemy 24](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2024.png)|Enemy 24|1|Variates|3|No shooting. The player can only kill him when it reaches its max size|
 |![Enemy 25](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2025.png)|Enemy 25|2|Variates|3|No shooting|
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|

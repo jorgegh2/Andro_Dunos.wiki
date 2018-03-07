@@ -80,7 +80,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 ## List of enemies ##
 |Image|Name|Hit points|Quantity|Appears in level...|Description|
 |:---:|:--:|:--------:|:------:|:-----------:|:---------:|
-|![Enemy Power-up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)|Enemy Power-up|1|1|All levels|test|
+|![Enemy Power-up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)|Enemy Power-up|1|1|All levels|If hitted, it leaves a Power-up item|
 |![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)|Enemy 1|1|4|1|test|
 |![Enemy 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2002.png)|Enemy 2|1|3|1|test|
 |![Enemy 03](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2003.png)|Enemy 3|1|4|1|test|
@@ -94,7 +94,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 11](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2011.png)|Enemy 11|2|3|1|test|
 |![Enemy 12](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2012.png)|Enemy 12|2|4|1|test|
 |![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2013.png)|Enemy 13|1|4|1|test|
-|![Enemy 14](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2014.png)|Enemy 14|40|1|1|Spawns six enemy 15|
+|![Enemy 14](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2014.png)|Enemy 14|40|1|1|Spawns six Enemy 15|
 |![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2015.png)|Enemy 15|1|6|1|test|
 |![Enemy 16](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2016.png)|Enemy 16|1|4|1|test|
 |![Enemy 17](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2017.png)|Enemy 17|10|1|1|tst|

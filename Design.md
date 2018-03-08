@@ -170,8 +170,8 @@ Congratulations! You now have completed the game. The end credits, where you can
 |Image|Name|Hit points|Quantity|Appears in level...|Important features|
 |:---:|:--:|:--------:|:------:|:-----------:|:---------:|
 |![Enemy Power-up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)|Enemy Power-up|1|1|All levels|If hitted, it leaves a Power-up item|
-|![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)|Enemy 1|1|4, 5|1, 2, 4, 5|No shooting|
-|![Enemy 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2002.png)|Enemy 2|1|3|1, 2, 4|test|
+|![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)|Enemy 1|1|4, 5|1, 2, 4, 5, 6|No shooting|
+|![Enemy 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2002.png)|Enemy 2|1|3|1, 2, 4, 6|test|
 |![Enemy 03](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2003.png)|Enemy 3|1|4, 5|1, 4|They appear and leave fast|
 |![Enemy 04](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2004.png)|Enemy 4|2|4|1, 2, 4, 5|test|
 |![Enemy 05](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2005.png)|Enemy 5|1|4|1, 2, 4|test|
@@ -220,15 +220,16 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
 |![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2 4|
-|![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png)|Mini Turret|2|1|1, 2, 4, 5|test|
+|![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png)|Mini Turret|2|1|1, 2, 4, 5, 6|test|
 |![Shots Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher.png)|Shots Launcher|5|1|1, 4|test|
 |![Shots Launcher 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher_02.png)|Shots Launcher 2|3|1|1, 2|test|
 |![Vertical Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Vertical_Launcher.png)|Vertical Launcher|10|1|1|test|
-|![Absorber](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Absorber.png)|Absorber|7|1|2|test|
+|![Absorber](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Absorber.png)|Absorber|7|1|2, 6|test|
 |![Gun](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Gun.png)|Gun|2|1|2|test|
 |![Vertical missile launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Vertical%20missile%20launcher.png)|Vertical missile launcher|2|1|2|test|
 |![Long turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Long%20turret.png)|Long turret|?|1|4|test|
 |![Vertical slider](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Vertical%20slider.png)|Vertical slider|20|Variates|5|test|
+|![Super turret]()|Super turret|5|1|6|test|
 |![Mini boss lvl 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Mini%20boss%20lvl2.png)|Mini boss Level 2|180|1|2|Fast and unexpected movements|
 |![Mini boss 1 lvl 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%20lvl4.png)|Mini boss 1 level 4|50|1|4|When it takes 40 hits, his top and bottom parts fall off|
 |![Mini boss 2 lvl 4 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%202%20lvl%204.png)|Mini boss 2 level 4 and 5|50|1|4, 5|It leaves the gameplay really fast, so it's difficult to kill him|

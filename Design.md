@@ -155,6 +155,11 @@ Did you survive this level? Was it hard? Well, you haven't seen anyting yet. So,
 
 ### Stage 6: Secret Base ###
 
+![Stage 06](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Stage%2006.png)
+![Stage 06 6](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Stage%2006%206.png)
+
+Challenging things are about to come. At this point, you need to be a good player and understand every use of the spaceship perfectly. This epic level adds more new enemies. Shots will come from any directions, so stay strong!
+
 #### Boss 6 ####
 
 ### Stage 7: Core ###

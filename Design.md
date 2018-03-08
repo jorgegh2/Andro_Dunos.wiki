@@ -154,7 +154,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |Image|Name|Hit points|Quantity|Appears in level...|Important features|
 |:---:|:--:|:--------:|:------:|:-----------:|:---------:|
 |![Enemy Power-up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)|Enemy Power-up|1|1|All levels|If hitted, it leaves a Power-up item|
-|![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)|Enemy 1|1|4, 5|1, 2, 4|No shooting|
+|![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)|Enemy 1|1|4, 5|1, 2, 4, 5|No shooting|
 |![Enemy 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2002.png)|Enemy 2|1|3|1, 2, 4|test|
 |![Enemy 03](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2003.png)|Enemy 3|1|4, 5|1, 4|They appear and leave fast|
 |![Enemy 04](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2004.png)|Enemy 4|2|4|1, 2, 4, 5|test|
@@ -196,7 +196,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 41](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2041.png)|Enemy 41|3|4|5|test|
 |![Enemy 42](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2042.png)|Enemy 42|6|Variates|5|test|
 |![Enemy 43](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2043.png)|Enemy 43|2|Variates|5|No shooting|
-|![Enemy 44](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2044.png)|Enemy 44|10|1|5|No shooting|
+|![Enemy 44](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2044.png)|Enemy 44|10|1|5|They only shoot when they aren't moving|
 |![Enemy 45](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2045.png)|Enemy 45|||||
 |![Enemy 46]()|Enemy 46|||||
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|

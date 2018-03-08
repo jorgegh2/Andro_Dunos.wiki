@@ -205,3 +205,12 @@ Congratulations! You now have completed the game. The end credits, where you can
 
 ## Gameplay ##
 ### Controls ###
+The player can move the spaceship in eight different directions:
+* **Right**
+* **Left**
+* **Down**
+* **Up**
+* **Diagonal between left and up**
+* **Diagonal between left and down**
+* **Diagonal between right and down**
+* **Diagonal between right and up**

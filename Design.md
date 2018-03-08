@@ -171,6 +171,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Absorber](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Absorber.png)|Absorber|7|1|2|test|
 |![Gun](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Gun.png)|Gun|2|1|2|test|
 |![Vertical missile launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Vertical%20missile%20launcher.png)|Vertical missile launcher|2|1|2|test|
+|![Long turret]()|Long turret|?|1|4|test|
 |![Mini boss lvl 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Mini%20boss%20lvl2.png)|Mini boss Level 2|180|1|2|Fast and unexpected movements|
 
 ##ignore the following##

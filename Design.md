@@ -202,4 +202,5 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Mini boss 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20boss%201.png)|Mini boss 1|50|If it takes 40 damage, it destroys his top and bottom part|
 |![Mini boss 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20boss%202.png)|Mini boss 2|-|It leaves the gameplay really fast, which is impossible to kill him|
 
-## Controls ##
+## Gameplay ##
+### Controls ###

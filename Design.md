@@ -138,7 +138,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 10](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2010.png)|Enemy 10|10|1|1|test|
 |![Enemy 11](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2011.png)|Enemy 11|2|3|1, 2, 4|test|
 |![Enemy 12](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2012.png)|Enemy 12|2|4|1|test|
-|![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2013.png)|Enemy 13|1|4|1|They appear and leave, without shooting|
+|![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2013.png)|Enemy 13|1|4|1, 4|They appear and leave, without shooting|
 |![Enemy 14](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2014.png)|Enemy 14|40|1|1|Spawns six Enemy 15|
 |![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2015.png)|Enemy 15|1|6|1|test|
 |![Enemy 17](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2017.png)|Enemy 17|10|1|1|test|
@@ -171,9 +171,10 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Absorber](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Absorber.png)|Absorber|7|1|2|test|
 |![Gun](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Gun.png)|Gun|2|1|2|test|
 |![Vertical missile launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Vertical%20missile%20launcher.png)|Vertical missile launcher|2|1|2|test|
-|![Long turret]()|Long turret|?|1|4|test|
+|![Long turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Long%20turret.png)|Long turret|?|1|4|test|
 |![Mini boss lvl 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Mini%20boss%20lvl2.png)|Mini boss Level 2|180|1|2|Fast and unexpected movements|
-|![Mini boss lvl 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%20lvl4.png)|Mini boss level 4|50|1|4|When it takes 40 hits, his top and bottom parts fall off|
+|![Mini boss 1 lvl 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%20lvl4.png)|Mini boss 1 level 4|50|1|4|When it takes 40 hits, his top and bottom parts fall off|
+|![Mini boss 2 lvl 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%202%20lvl%204.png)|Mini boss 2 level 4|50|1|4|It leaves the gameplay really fast, so it's difficult to kill him|
 
 ##ignore the following##
 ### Level 4 ##
@@ -203,6 +204,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Boss ability](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/boss%20ability.png)|Boss|-|The Boss launches different shots to close positions to the player|
 |![Mini boss 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20boss%201.png)|Mini boss 1|50|If it takes 40 damage, it destroys his top and bottom part|
 |![Mini boss 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20boss%202.png)|Mini boss 2|-|It leaves the gameplay really fast, which is impossible to kill him|
+
 
 ## Gameplay ##
 

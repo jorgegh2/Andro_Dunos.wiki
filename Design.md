@@ -103,6 +103,9 @@ What a rounded head! This boss has a very peculiar thing: a bug! This bug is awe
 
 ### Stage 4: Caven ###
 
+![Stage 04](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Stage%2004.png)
+![Stage 04 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Stage%2004%204.png)
+
 #### Boss 4 ####
 
 ![Boss 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Boss%204.png)

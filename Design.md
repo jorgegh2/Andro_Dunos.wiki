@@ -137,6 +137,9 @@ The boss also invokes four enemies of this type:
 
 #### Boss 5 ####
 
+Did you survive this level? Was it hard? Well, you haven't seen anyting yet. So, this boss launches a group of 4 Enemy 48
+![Enemy 48](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2048.png), a multiple attack which consists on launching energy rings and  aso big missiles.
+
 ### Stage 6: Secret Base ###
 
 #### Boss 6 ####
@@ -200,7 +203,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 45](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2045.png)|Enemy 45|2|4|5|No shooting|
 |![Enemy 46](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2046.png)|Enemy 46|1|Variates|5|Really fast and unexpected movement towards the player|
 |![Enemy 47](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2047.png)|Enemy 47|30|5|5|Every shot it takes counts as if you hit the boss|
-|![Enemy 48]()|Enemy 48||||Invoked by the boss|
+|![Enemy 48](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2048.png)|Enemy 48|3|4|5|Invoked by the boss, shooting vertically|
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
 |![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2 4|

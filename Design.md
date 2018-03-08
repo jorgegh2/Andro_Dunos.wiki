@@ -105,6 +105,8 @@ What a rounded head! This boss has a very peculiar thing: a bug! This bug is awe
 
 #### Boss 4 ####
 
+![Boss 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Boss%204.png)
+
 ### Stage 5: Meteorite ###
 
 #### Boss 5 ####

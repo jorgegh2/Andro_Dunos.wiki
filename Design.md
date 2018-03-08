@@ -135,12 +135,23 @@ The boss also invokes four enemies of this type:
 ![Stage 05](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Stage%2005.png)
 ![Stage 05 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Stage%2005%205.png)
 
+Do you like space? This level is full of asteroids and enemies. The enemies move so fast that, apart from having a good reaction time and being a nice dodger, you will also need a good capacity for expecting things. There will come so, so many enemies that you won't even recognize all of them at the same time!
+
+**DIFFICULTY:** MEDIUM
+
 #### Boss 5 ####
 
 ![Boss 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Boss%205.png)
 
 Did you survive this level? Was it hard? Well, you haven't seen anyting yet. So, this boss launches a group of 4 Enemy 48
-![Enemy 48](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2048.png), a multiple attack which consists on launching energy rings and also big missiles. When finishing every round of attacks, he protects himself for one moment by hiding on two rocks. Whenever he gets out of the rocks, he launches these 4 Enemy 48. It is an easy boss, because his attacks are easily predictable.
+![Enemy 48](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2048.png), a multiple attack which consists on launching energy rings and also big missiles. When finishing every round of attacks, he protects himself for one moment by hiding on two rocks. Whenever he gets out of the rocks, he launches these 4 Enemy 48. It is an easy boss, because his attacks are easily predictable. Also, just aim at his central part of the body!
+
+**Estimated HP:** 100
+
+**Special ability:** The boss invokes two enemies. They only have 1 HP and they don't shot, just run after you to reach you and destroy the player. It is only used when the player still hasn't killed the boss in a long period of time.
+![Boss 1 SA](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Boss_SA.png)
+
+**Difficulty:** Easy
 
 ### Stage 6: Secret Base ###
 

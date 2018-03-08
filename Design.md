@@ -162,6 +162,8 @@ Challenging things are about to come. At this point, you need to be a good playe
 
 #### Boss 6 ####
 
+![Boss 6](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Boss%206.png)
+
 ### Stage 7: Core ###
 
 #### Boss 7 ####

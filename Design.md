@@ -215,7 +215,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 44](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2044.png)|Enemy 44|10|1|5|They only shoot when they aren't moving|
 |![Enemy 45](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2045.png)|Enemy 45|2|4|5|No shooting|
 |![Enemy 46](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2046.png)|Enemy 46|1|Variates|5, 6|Really fast and unexpected movement towards the player|
-|![Enemy 47](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2047.png)|Enemy 47|30|5|5|Every shot it takes counts as if you hit the boss|
+|![Enemy 47](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2047.png)|Enemy 47|30|5|5, 6|Every shot it takes counts as if you hit the boss|
 |![Enemy 48](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2048.png)|Enemy 48|3|4|5|Invoked by the boss, shooting vertically|
 |![Enemy 49](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2049.png)|Enemy 49|10|2|6|test|
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
@@ -238,7 +238,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Mini boss 1 lvl 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%20lvl4.png)|Mini boss 1 level 4|50|1|4|When it takes 40 hits, his top and bottom parts fall off|
 |![Mini boss 2 lvl 4 5 6](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%202%20lvl%204.png)|Mini boss 2 level 4 5 and 6|50|1|4, 5|It leaves the gameplay really fast, so it's difficult to kill him|
 |![Mini boss lvl 2 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Mini%20boss%202%20lvl5.png)|Mini boss 3 level 5|30|1|5|Uses rocks as shields when he moves side to side|
-|![Mini boss 3 lvl 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Mini%20boss%203%20lvl5.png)|Mini boss 3 level 5|30|1|5|Invokes five Enemy 47 and shoots a big laser|
+|![Mini boss 3 lvl 5 6](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Mini%20boss%203%20lvl5.png)|Mini boss 3 level 5 and 6|30|1|5|Invokes five Enemy 47 and shoots a big laser|
 |![Mini boss lvl 6](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Mini%20boss%20lvl%206.png)|Mini boss level 6|100|1|6|First the player needs to shoot his protective rocks, 50 hit points needed for it. Then another 50 hit points are needed to kill him. Launches missiles that follow the player|
 
 ## Gameplay ##

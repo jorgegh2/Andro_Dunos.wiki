@@ -132,6 +132,9 @@ The boss also invokes four enemies of this type:
 
 ### Stage 5: Meteorite ###
 
+![Stage 05](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Stage%2005.png)
+![Stage 05 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Stage%2005%205.png)
+
 #### Boss 5 ####
 
 ### Stage 6: Secret Base ###
@@ -192,8 +195,8 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 40](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2040.png)|Enemy 40|2|Variates|5|No shooting, fast speed|
 |![Enemy 41](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2041.png)|Enemy 41|3|4|5|test|
 |![Enemy 42](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2042.png)|Enemy 42|6|3|5|test|
-|![Enemy 43](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2043.png)|Enemy 43|2||5|test|
-|![Enemy 44](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2044.png)|Enemy 44||4|5|test|
+|![Enemy 43](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2043.png)|Enemy 43|2|Variates|5|test|
+|![Enemy 44](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2044.png)|Enemy 44||1|5|test|
 |![Enemy 45](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2045.png)|Enemy 45|||||
 |![Enemy 46]()|Enemy 46|||||
 

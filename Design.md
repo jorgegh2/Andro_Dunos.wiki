@@ -186,7 +186,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 14](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2014.png)|Enemy 14|40|1|1|Spawns six Enemy 15|
 |![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2015.png)|Enemy 15|1|6|1|test|
 |![Enemy 17](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2017.png)|Enemy 17|10|1|1|test|
-|![Enemy 18](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2018.png)|Enemy 18|2|3|2|test|
+|![Enemy 18](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2018.png)|Enemy 18|2|3|2, 6|test|
 |![Enemy 19](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2019.png)|Enemy 19|5|1|2|test|
 |![Enemy 20](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2020.png)|Enemy 20|1|4, 6|3|No shooting|
 |![Enemy 21](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2021.png)|Enemy 21|4|1|3|No shooting|

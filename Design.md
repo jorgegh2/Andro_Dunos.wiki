@@ -204,6 +204,9 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Mini boss 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20boss%202.png)|Mini boss 2|-|It leaves the gameplay really fast, which is impossible to kill him|
 
 ## Gameplay ##
+
+
+
 ### Controls ###
 
 ![Neo Geo controls](https://github.com/jorgegh2/Project1/blob/master/docs/misc./neo_geo_mvs_cabinet_control_panel__3d__by_arcade_tv-db2t60r.jpg)
@@ -217,3 +220,5 @@ The player can move the spaceship in eight different directions:
 * **Diagonal between left and down**
 * **Diagonal between right and down**
 * **Diagonal between right and up**
+
+There is also a shooting button and a change weapon button. Furthermore, the players also have one button to insert coin and join game.

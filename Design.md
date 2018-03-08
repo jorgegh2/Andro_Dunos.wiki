@@ -222,6 +222,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 50](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2050.png)|Enemy 50|10|1|6|A large centipede-alike creature comes from the ground and comes fast to the player|
 |![Enemy 51](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2051.png)|Enemy 51|5|1|6|A drill comes out of the ground vertically to the opposite side|
 |![Enemy 52](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2052.png)|Enemy 52|10|2|6|test|
+|![Enemy 53](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2053.png)|Enemy 53|5|6|6|test|
 |![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2, 6|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2 4|
 |![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png)|Mini Turret|2|1|1, 2, 4, 5, 6|test|

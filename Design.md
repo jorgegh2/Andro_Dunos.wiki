@@ -92,6 +92,15 @@ Do you fear slimy things? Well, I'm afraid this will be a problem. This level is
 
 ![Boss 3](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Boss%203.png)
 
+What a rounded head! This boss has a very peculiar thing: a bug! This bug is awesome, the player can just stay at the respawn point and the enemy boss won't hit it with his rock punches. When he has half or less of his total HP, he will launch fire spheres to you, and sometimes these can hit you if you stay at the position where, with the help of the bug, he can't hit you. It is recommended not to abuse this bug, because videogames are meant to have fun!
+
+**Estimated HP:** 100
+
+**Special ability:** The boss invokes two enemies. They only have 1 HP and they don't shot, just run after you to reach you and destroy the player. It is only used when the player still hasn't killed the boss in a long period of time.
+![Boss 1 SA](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Boss_SA.png)
+
+**Difficulty:** Very easy
+
 ### Stage 4: Caven ###
 
 #### Boss 4 ####

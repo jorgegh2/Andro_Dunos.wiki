@@ -177,7 +177,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 05](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2005.png)|Enemy 5|1|4|1, 2, 4|test|
 |![Enemy 06](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2006.png)|Enemy 6|5|1|1, 2, 4|test|
 |![Enemy 07](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2007.png)|Enemy 7|3|2, 3|1, 2, 4, 5, 6|Fires two missiles and leaves|
-|![Enemy 08](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2008.png)|Enemy 8|1|Variates|1, 2, 4|test|
+|![Enemy 08](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2008.png)|Enemy 8|1|Variates|1, 2, 4, 6|test|
 |![Enemy 09](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2009.png)|Enemy 9|1, 2|7, 3|1, 4, 5, 6|test|
 |![Enemy 10](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2010.png)|Enemy 10|10|1|1|test|
 |![Enemy 11](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2011.png)|Enemy 11|2|3|1, 2, 4, 5|test|
@@ -185,7 +185,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2013.png)|Enemy 13|1|4|1, 4, 5|They appear and leave, without shooting|
 |![Enemy 14](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2014.png)|Enemy 14|40|1|1|Spawns six Enemy 15|
 |![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2015.png)|Enemy 15|1|6|1|test|
-|![Enemy 17](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2017.png)|Enemy 17|10|1|1|test|
+|![Enemy 17](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2017.png)|Enemy 17|10|1|1, 6|test|
 |![Enemy 18](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2018.png)|Enemy 18|2|3|2, 6|test|
 |![Enemy 19](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2019.png)|Enemy 19|5|1|2|test|
 |![Enemy 20](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2020.png)|Enemy 20|1|4, 6|3|No shooting|
@@ -209,19 +209,20 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 38](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2038.png)|Enemy 38|1|4|4|No shooting, invoked by the boss|
 |![Enemy 39](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2039.png)|Enemy 39|2|Variates|5|No shooting|
 |![Enemy 40](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2040.png)|Enemy 40|2|Variates|5, 6|No shooting, fast speed|
-|![Enemy 41](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2041.png)|Enemy 41|3|4|5|test|
+|![Enemy 41](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2041.png)|Enemy 41|3|4|5, 6|test|
 |![Enemy 42](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2042.png)|Enemy 42|6|Variates|5|test|
 |![Enemy 43](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2043.png)|Enemy 43|2|Variates|5|No shooting|
 |![Enemy 44](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2044.png)|Enemy 44|10|1|5|They only shoot when they aren't moving|
 |![Enemy 45](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2045.png)|Enemy 45|2|4|5|No shooting|
-|![Enemy 46](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2046.png)|Enemy 46|1|Variates|5|Really fast and unexpected movement towards the player|
+|![Enemy 46](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2046.png)|Enemy 46|1|Variates|5, 6|Really fast and unexpected movement towards the player|
 |![Enemy 47](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2047.png)|Enemy 47|30|5|5|Every shot it takes counts as if you hit the boss|
 |![Enemy 48](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2048.png)|Enemy 48|3|4|5|Invoked by the boss, shooting vertically|
 |![Enemy 49](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2049.png)|Enemy 49|10|2|6|test|
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
 |![Enemy 50](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2050.png)|Enemy 50|10|1|6|A large centipede-alike creature comes from the ground and comes fast to the player|
 |![Enemy 51](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2051.png)|Enemy 51|5|1|6|A drill comes out of the ground vertically to the opposite side|
-|![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2|test|
+|![Enemy 52](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2052.png)||||||
+|![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2, 6|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2 4|
 |![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png)|Mini Turret|2|1|1, 2, 4, 5, 6|test|
 |![Shots Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher.png)|Shots Launcher|5|1|1, 4|test|
@@ -238,6 +239,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Mini boss 2 lvl 4 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%202%20lvl%204.png)|Mini boss 2 level 4 and 5|50|1|4, 5|It leaves the gameplay really fast, so it's difficult to kill him|
 |![Mini boss lvl 2 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Mini%20boss%202%20lvl5.png)|Mini boss 3 level 5|30|1|5|Uses rocks as shields when he moves side to side|
 |![Mini boss 3 lvl 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Mini%20boss%203%20lvl5.png)|Mini boss 3 level 5|30|1|5|Invokes five Enemy 47 and shoots a big laser|
+|![Mini boss lvl 6](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Mini%20boss%20lvl%206.png)|Mini boss level 6|100|1|6|First the player needs to shoot his protective rocks, 50 hit points needed for it. Then another 50 hit points are needed to kill him|
 
 ## Gameplay ##
 ### Controls ###

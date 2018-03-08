@@ -126,15 +126,15 @@ Congratulations! You now have completed the game. The end credits, where you can
 |Image|Name|Hit points|Quantity|Appears in level...|Important features|
 |:---:|:--:|:--------:|:------:|:-----------:|:---------:|
 |![Enemy Power-up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)|Enemy Power-up|1|1|All levels|If hitted, it leaves a Power-up item|
-|![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)|Enemy 1|1|4|1, 2|test|
-|![Enemy 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2002.png)|Enemy 2|1|3|1, 2|test|
+|![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)|Enemy 1|1|4|1, 2, 4|No shooting|
+|![Enemy 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2002.png)|Enemy 2|1|3|1, 2, 4|test|
 |![Enemy 03](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2003.png)|Enemy 3|1|4|1, 4|They appear and leave fast|
-|![Enemy 04](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2004.png)|Enemy 4|2|4|1, 2|test|
-|![Enemy 05](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2005.png)|Enemy 5|1|4|1, 2|test|
-|![Enemy 06](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2006.png)|Enemy 6|5|1|1, 2|test|
+|![Enemy 04](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2004.png)|Enemy 4|2|4|1, 2, 4|test|
+|![Enemy 05](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2005.png)|Enemy 5|1|4|1, 2, 4|test|
+|![Enemy 06](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2006.png)|Enemy 6|5|1|1, 2, 4|test|
 |![Enemy 07](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2007.png)|Enemy 7|3|2, 3|1, 2|Fires two missiles and leaves|
-|![Enemy 08](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2008.png)|Enemy 8|1|Variates|1, 2|test|
-|![Enemy 09](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2009.png)|Enemy 9|1, 2|7, 3|1|test|
+|![Enemy 08](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2008.png)|Enemy 8|1|Variates|1, 2, 4|test|
+|![Enemy 09](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2009.png)|Enemy 9|1, 2|7, 3|1, 4|test|
 |![Enemy 10](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2010.png)|Enemy 10|10|1|1|test|
 |![Enemy 11](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2011.png)|Enemy 11|2|3|1, 2|test|
 |![Enemy 12](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2012.png)|Enemy 12|2|4|1|test|
@@ -162,8 +162,8 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 35](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2035.png)|Enemy 35|1|6|3|No shooting|
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
 |![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2|test|
-|![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1|Launches four Enemy 3 in Level 1 and Level 2, four Enemy 5 in Level 2|
-|![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png)|Mini Turret|2|1|1, 2|test|
+|![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2|
+|![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png)|Mini Turret|2|1|1, 2, 4|test|
 |![Shots Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher.png)|Shots Launcher|5|1|1|test|
 |![Shots Launcher 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher_02.png)|Shots Launcher 2|3|1|1, 2|test|
 |![Vertical Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Vertical_Launcher.png)|Vertical Launcher|10|1|1|test|

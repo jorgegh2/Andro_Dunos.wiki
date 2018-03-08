@@ -196,7 +196,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 41](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2041.png)|Enemy 41|3|4|5|test|
 |![Enemy 42](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2042.png)|Enemy 42|6|3|5|test|
 |![Enemy 43](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2043.png)|Enemy 43|2|Variates|5|test|
-|![Enemy 44](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2044.png)|Enemy 44||1|5|test|
+|![Enemy 44](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2044.png)|Enemy 44|10|1|5|test|
 |![Enemy 45](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2045.png)|Enemy 45|||||
 |![Enemy 46]()|Enemy 46|||||
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
@@ -212,7 +212,8 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Long turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Long%20turret.png)|Long turret|?|1|4|test|
 |![Mini boss lvl 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Mini%20boss%20lvl2.png)|Mini boss Level 2|180|1|2|Fast and unexpected movements|
 |![Mini boss 1 lvl 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%20lvl4.png)|Mini boss 1 level 4|50|1|4|When it takes 40 hits, his top and bottom parts fall off|
-|![Mini boss 2 lvl 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%202%20lvl%204.png)|Mini boss 2 level 4|50|1|4|It leaves the gameplay really fast, so it's difficult to kill him|
+|![Mini boss 2 lvl 4 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%202%20lvl%204.png)|Mini boss 2 level 4 and 5|50|1|4, 5|It leaves the gameplay really fast, so it's difficult to kill him|
+|![Mini boss lvl 2 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Mini%20boss%202%20lvl5.png)|Mini boss 2 level 5|||||
 
 ##ignore the following##
 ### Level 4 ##

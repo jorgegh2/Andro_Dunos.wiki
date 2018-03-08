@@ -128,7 +128,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy Power-up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)|Enemy Power-up|1|1|All levels|If hitted, it leaves a Power-up item|
 |![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)|Enemy 1|1|4|1, 2|test|
 |![Enemy 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2002.png)|Enemy 2|1|3|1, 2|test|
-|![Enemy 03](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2003.png)|Enemy 3|1|4|1|test|
+|![Enemy 03](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2003.png)|Enemy 3|1|4|1, 4|No shooting, they appear and leave fast|
 |![Enemy 04](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2004.png)|Enemy 4|2|4|1, 2|test|
 |![Enemy 05](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2005.png)|Enemy 5|1|4|1, 2|test|
 |![Enemy 06](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2006.png)|Enemy 6|5|1|1, 2|test|
@@ -141,7 +141,6 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2013.png)|Enemy 13|1|4|1|They appear and leave, without shooting|
 |![Enemy 14](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2014.png)|Enemy 14|40|1|1|Spawns six Enemy 15|
 |![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2015.png)|Enemy 15|1|6|1|test|
-|![Enemy 16](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2016.png)|Enemy 16|1|4|1|They appear and leave, without shooting|
 |![Enemy 17](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2017.png)|Enemy 17|10|1|1|test|
 |![Enemy 18](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2018.png)|Enemy 18|2|3|2|test|
 |![Enemy 19](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2019.png)|Enemy 19|5|1|2|test|

@@ -174,7 +174,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2002.png)|Enemy 2|1|3|1, 2, 4, 6|test|
 |![Enemy 03](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2003.png)|Enemy 3|1|4, 5|1, 4|They appear and leave fast|
 |![Enemy 04](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2004.png)|Enemy 4|2|4|1, 2, 4, 5|test|
-|![Enemy 05](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2005.png)|Enemy 5|1|4|1, 2, 4|test|
+|![Enemy 05](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2005.png)|Enemy 5|1|4|1, 2, 4, 6|test|
 |![Enemy 06](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2006.png)|Enemy 6|5|1|1, 2, 4|test|
 |![Enemy 07](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2007.png)|Enemy 7|3|2, 3|1, 2, 4, 5, 6|Fires two missiles and leaves|
 |![Enemy 08](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2008.png)|Enemy 8|1|Variates|1, 2, 4, 6|test|

@@ -199,7 +199,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 44](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2044.png)|Enemy 44|10|1|5|They only shoot when they aren't moving|
 |![Enemy 45](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2045.png)|Enemy 45|2|4|5|No shooting|
 |![Enemy 46](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2046.png)|Enemy 46|1|Variates|5|Really fast and unexpected movement towards the player|
-|![Enemy 47](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2047.png)|Enemy 47|1|5|5|test|
+|![Enemy 47](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2047.png)|Enemy 47|20|5|5|Every shot it takes counts as if you hit the boss|
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
 |![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2 4|

@@ -159,11 +159,11 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 06](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2006.png)|Enemy 6|5|1|1, 2, 4|test|
 |![Enemy 07](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2007.png)|Enemy 7|3|2, 3|1, 2, 4|Fires two missiles and leaves|
 |![Enemy 08](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2008.png)|Enemy 8|1|Variates|1, 2, 4|test|
-|![Enemy 09](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2009.png)|Enemy 9|1, 2|7, 3|1, 4|test|
+|![Enemy 09](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2009.png)|Enemy 9|1, 2|7, 3|1, 4, 5|test|
 |![Enemy 10](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2010.png)|Enemy 10|10|1|1|test|
 |![Enemy 11](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2011.png)|Enemy 11|2|3|1, 2, 4|test|
 |![Enemy 12](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2012.png)|Enemy 12|2|4|1|test|
-|![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2013.png)|Enemy 13|1|4|1, 4|They appear and leave, without shooting|
+|![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2013.png)|Enemy 13|1|4|1, 4, 5|They appear and leave, without shooting|
 |![Enemy 14](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2014.png)|Enemy 14|40|1|1|Spawns six Enemy 15|
 |![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2015.png)|Enemy 15|1|6|1|test|
 |![Enemy 17](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2017.png)|Enemy 17|10|1|1|test|
@@ -188,6 +188,15 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 36](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2036.png)|Enemy 36|6|2, 4|4|test|
 |![Enemy 37](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2037.png)|Enemy 37|1|4|4|No shooting|
 |![Enemy 38](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2038.png)|Enemy 38|1|4|4|No shooting|
+|![Enemy 39]()|Enemy 39|2|Variates|5|No shooting|
+|![Enemy 40]()|Enemy 40|2|Variates|5|No shooting, fast speed|
+|![Enemy 41]()|Enemy 41|3|4|5|test|
+|![Enemy 42]()|Enemy 42|||||
+|![Enemy 43]()|Enemy 43|||||
+|![Enemy 44]()|Enemy 44|||||
+|![Enemy 45]()|Enemy 45|||||
+|![Enemy 46]()|Enemy 46|||||
+
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
 |![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2 4|

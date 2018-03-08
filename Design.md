@@ -122,6 +122,7 @@ This is the first time a boss has more than 200 hit points. The strong tank will
 ![Boss 1 SA](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Boss_SA.png)
 
 **Special ability 2:** The boss will launch lots energy cylinders desperately if he has 120 HP or less.
+
 ![Special ability boss 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Special%20ability%20boss%204.png)
 
 **Difficulty:** Medium

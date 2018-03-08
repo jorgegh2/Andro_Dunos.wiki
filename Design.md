@@ -116,6 +116,9 @@ This level isn't special at all. You, the player, will see many enemies from the
 
 This is the first time a boss has more than 200 hit points. The strong tank will try to destroy you with a flamethrower. And be careful: if you hit him half of his total HP, he will use a very special ability which is very difficult to dodge.
 
+The boss also invokes four enemies of this type:
+![Enemy 38](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2038.png)
+
 **Estimated HP:** 240
 
 **Special ability:** The boss invokes two enemies. They only have 1 HP and they don't shot, just run after you to reach you and destroy the player. It is only used when the player still hasn't killed the boss in a long period of time.
@@ -183,6 +186,8 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 34](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2034.png)|Enemy 34|5|9|3|No shooting|
 |![Enemy 35](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2035.png)|Enemy 35|1|6|3|No shooting|
 |![Enemy 36](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2036.png)|Enemy 36|6|2, 4|4|test|
+|![Enemy 37](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2037.png)|Enemy 37|1|4|4|No shooting|
+|![Enemy 38](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2038.png)|Enemy 38|1|4|4|No shooting|
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
 |![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2 4|

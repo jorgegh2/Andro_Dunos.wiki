@@ -166,7 +166,7 @@ Challenging things are about to come. At this point, you need to be a good playe
 
 ![Boss 6](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Boss%206.png)
 
-To kill this boss, you need to hit his inferor, central and top part. It is hard because it's well protected and launches giant lasers horizontally. Also, invokes 4 Enemy 54 ![Enemy 54](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2054.png). It changes from right to left and vice versa,, so you will need, eventually, to hit him with your Type 2 weapon, to shoot from your spaceship's back. Whenever the boss changes its position, you can't hit him. When you hit him 100 times, his inferior part gets destroyed. When his central part is unprotected, just hit him 50 times. Finally, his top part is uncovered. Hit it 50 more times, and your job is done!
+To kill this boss, you need to hit his inferor, central and top part. It is hard because it's well protected and launches giant lasers horizontally. Also, invokes 4 Enemy 54 ![Enemy 54](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2054.png). It changes from right to left and vice versa,, so you will need, eventually, to hit him with your Type 2 weapon, to shoot from your spaceship's back. Whenever the boss changes its position, you can't hit him. When you hit him 100 times, his inferior part gets destroyed. When his central part is unprotected, just hit him 50 times. Finally, his top part is uncovered. Hit it 50 more times, and your job is done. But, be careful, by uncovering his top he can hit you with automated big rounded lasers that appear from his bottom!
 
 **Estimated HP:** 200
 

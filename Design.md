@@ -188,13 +188,13 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 36](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2036.png)|Enemy 36|6|2, 4|4|test|
 |![Enemy 37](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2037.png)|Enemy 37|1|4|4|No shooting|
 |![Enemy 38](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2038.png)|Enemy 38|1|4|4|No shooting|
-|![Enemy 39]()|Enemy 39|2|Variates|5|No shooting|
-|![Enemy 40]()|Enemy 40|2|Variates|5|No shooting, fast speed|
-|![Enemy 41]()|Enemy 41|3|4|5|test|
-|![Enemy 42]()|Enemy 42|||||
-|![Enemy 43]()|Enemy 43|||||
-|![Enemy 44]()|Enemy 44|||||
-|![Enemy 45]()|Enemy 45|||||
+|![Enemy 39](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2039.png)|Enemy 39|2|Variates|5|No shooting|
+|![Enemy 40](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2040.png)|Enemy 40|2|Variates|5|No shooting, fast speed|
+|![Enemy 41](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2041.png)|Enemy 41|3|4|5|test|
+|![Enemy 42](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2042.png)|Enemy 42|6|3|5|test|
+|![Enemy 43](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2043.png)|Enemy 43|2||5|test|
+|![Enemy 44](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2044.png)|Enemy 44||4|5|test|
+|![Enemy 45](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2045.png)|Enemy 45|||||
 |![Enemy 46]()|Enemy 46|||||
 
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|

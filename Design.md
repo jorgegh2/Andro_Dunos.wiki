@@ -138,7 +138,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 25](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2025.png)|Enemy 25|2|Variates|Variates|No shooting|
 |![Enemy 26](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2026.png)|Enemy 26|10 headshots|1|3|No shooting|
 |![Enemy 27](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2027.png)|Enemy 27|4|Variates|3|No shooting|
-|![Enemy 28](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2028.png)|Enemy 28|5|1|3|No shooting|
+|![Enemy 28](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2028.png)|Enemy 28|5|1|3|Long lick|
 |![Enemy 29](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2029.png)|Enemy 29|3|Variates|3|No shooting|
 |![Enemy 30](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2030.png)|Enemy 30|5|1|3|test|
 |![Enemy 31](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2031.png)|Enemy 31|5|3|3|No shooting|

@@ -205,6 +205,9 @@ Congratulations! You now have completed the game. The end credits, where you can
 
 ## Gameplay ##
 ### Controls ###
+
+![Neo Geo controls](https://github.com/jorgegh2/Project1/blob/master/docs/misc./neo_geo_mvs_cabinet_control_panel__3d__by_arcade_tv-db2t60r.jpg)
+
 The player can move the spaceship in eight different directions:
 * **Right**
 * **Left**

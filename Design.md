@@ -199,7 +199,6 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 44](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2044.png)|Enemy 44||1|5|test|
 |![Enemy 45](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2045.png)|Enemy 45|||||
 |![Enemy 46]()|Enemy 46|||||
-
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
 |![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2 4|

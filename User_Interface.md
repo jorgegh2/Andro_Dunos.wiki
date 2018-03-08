@@ -61,14 +61,14 @@
 
 ![Continue screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Continue.png)
 
-**7. Stage clear screen*
+**7. Stage clear screen**
    * This screen appears when the player completes a level. If he hasn't picked up all the Bonuses, there will be no bonus. If the player picks some Bonuses, there will be bonus points.
 
 ![Stage clear](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Stage%20Clear.png)
 ![No bonus](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Clear%20bonus2.png)
 ![Bonus](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/androdun053.png)
 
-**7. Game Over screen**
+**8. Game Over screen**
    * This screen appears when the "Continue screen" counter reaches 0 and stops. This means the current game is over.
 
 ![Game Over screen](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Game%20Over.png)

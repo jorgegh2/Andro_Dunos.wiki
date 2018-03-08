@@ -124,7 +124,7 @@ The boss also invokes four enemies of this type:
 **Special ability:** The boss invokes two enemies. They only have 1 HP and they don't shot, just run after you to reach you and destroy the player. It is only used when the player still hasn't killed the boss in a long period of time.
 ![Boss 1 SA](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Boss_SA.png)
 
-**Special ability 2:** The boss will launch lots energy cylinders desperately if he has 120 HP or less.
+**Special ability 2:** The boss will launch lots energy cylinders desperately near the player if he has 120 HP or less.
 
 ![Special ability boss 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Special%20ability%20boss%204.png)
 
@@ -219,40 +219,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Mini boss lvl 2 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Mini%20boss%202%20lvl5.png)|Mini boss 3 level 5|30|1|5|Uses rocks as shields when he moves side to side|
 |![Mini boss 3 lvl 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Mini%20boss%203%20lvl5.png)|Mini boss 3 level 5|30|1|5|Invokes five Enemy 47 and shoots a big laser|
 
-##ignore the following##
-### Level 4 ##
-|Image|Name|Hit Points|Description|
-|:---:|:-:|:--------:|:---------:|
-|![Enemy 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%201.png)|Enemy 1|1|-|
-|![Enemy 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%202.png)|Enemy 2|1|-|
-|![Enemy 3](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%203.png)|Enemy 3|1|-|
-|![Enemy 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%204.png)|Enemy 4|3|-|
-|![Enemy 5](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%205.png)|Enemy 5|1|-|
-|![Enemy 6](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%206.png)|Enemy 6|1|-|
-|![Enemy 7](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%207.png)|Enemy 7|1|-|
-|![Enemy 8](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%208.png)|Enemy 8|1|-|
-|![Enemy 9](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%209.png)|Enemy 9|1|-|
-|![Enemy 10](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2010.png)|Enemy 10|4|-|
-|![Enemy 11](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2011.png)|Enemy 11|1|-|
-|![Enemy 12](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2012.png)|Enemy 12|1|-|
-|![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2013.png)|Enemy 13|1|-|
-|![Enemy 14](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2014.png)|Enemy 14|1|-|
-|![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2015.png)|Enemy 15|2|-|
-|![Enemy 16](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%2016.png)|Enemy 16|1|-|
-|![Mini turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20turret.png)|Mini turret|1|-|
-|![Shots launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/shots%20launcher.png)|Shots launcher|1|Fires 3 big shots to the spaceship|
-|![Missile launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/missile%20launcher.png)|Missile launcher|6|-|
-|![Enemy 1 launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/enemy%201%20launcher.png)|Enemy 1 launcher|1|Launches enemy 1 units and a Bonus|
-|![Boss](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/boss.png)|Enemy 1|240|If it takes 120 damage, the Boss starts to break himself and uses his ability|
-|![Boss ability](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/boss%20ability.png)|Boss|-|The Boss launches different shots to close positions to the player|
-|![Mini boss 1](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20boss%201.png)|Mini boss 1|50|If it takes 40 damage, it destroys his top and bottom part|
-|![Mini boss 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/mini%20boss%202.png)|Mini boss 2|-|It leaves the gameplay really fast, which is impossible to kill him|
-
-
 ## Gameplay ##
-
-
-
 ### Controls ###
 
 ![Neo Geo controls](https://github.com/jorgegh2/Project1/blob/master/docs/misc./neo_geo_mvs_cabinet_control_panel__3d__by_arcade_tv-db2t60r.jpg)

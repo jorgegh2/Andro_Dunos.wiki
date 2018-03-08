@@ -219,6 +219,8 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 48](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2048.png)|Enemy 48|3|4|5|Invoked by the boss, shooting vertically|
 |![Enemy 49](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2049.png)|Enemy 49|10|2|6|test|
 |![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
+|![Enemy 50](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2050.png)|Enemy 50|10|1|6|A large centipede-alike creature comes from the ground and comes fast to the player|
+|![Enemy 51](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2051.png)|Enemy 51|5|1|6|A drill comes out of the ground vertically to the opposite side|
 |![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2 4|
 |![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png)|Mini Turret|2|1|1, 2, 4, 5, 6|test|

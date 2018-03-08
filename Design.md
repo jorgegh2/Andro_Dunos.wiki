@@ -106,9 +106,25 @@ What a rounded head! This boss has a very peculiar thing: a bug! This bug is awe
 ![Stage 04](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Stage%2004.png)
 ![Stage 04 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Stage%2004%204.png)
 
+This level isn't special at all. You, the player, will see many enemies from the previous levels. There are two mini bosses that are easy to dodge its attacks and kill them. The action happens inside a cave, with many rocks as obstacles.
+
+**DIFFICULTY:** EASY
+
 #### Boss 4 ####
 
 ![Boss 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Boss%204.png)
+
+This is the first time a boss has more than 200 hit points. The strong tank will try to destroy you with a flamethrower. And be careful: if you hit him half of his total HP, he will use a very special ability which is very difficult to dodge.
+
+**Estimated HP:** 240
+
+**Special ability:** The boss invokes two enemies. They only have 1 HP and they don't shot, just run after you to reach you and destroy the player. It is only used when the player still hasn't killed the boss in a long period of time.
+![Boss 1 SA](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Boss_SA.png)
+
+**Special ability 2:** The boss will launch lots energy cylinders desperately if he has 120 HP or less.
+![Special ability boss 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Special%20ability%20boss%204.png)
+
+**Difficulty:** Medium
 
 ### Stage 5: Meteorite ###
 

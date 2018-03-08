@@ -84,7 +84,11 @@ Well, here we are, with the level 2 boss. This boss is quite easy. He shots fast
 ![Stage 03](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Stage_03.png)
 ![Stage 03 3](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Stage_03_3.png)
 
+Do you fear slimy things? Well, I'm afraid this will be a problem. This level is 90% composed by slimy enemies, slimy walls, slimy everything! There are a lot of enemies, I mean... a lot. Prepare to dodge fast enemy movements and some shots, or you will lose!
+
 #### Boss 3 ####
+
+
 
 ### Stage 4: Caven ###
 

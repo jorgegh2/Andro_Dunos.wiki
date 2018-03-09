@@ -34,7 +34,7 @@ When a **mysterious alien race**, tries to **conquer the earth**, **earthlings**
 
    ![1UP](https://github.com/jorgegh2/Project1/blob/master/docs/Items/level_up_verified.png)
 
-Please note that each hit point of every enemy has been tested with the single shot weapon, without any power ups.
+Please note that each hit point of every enemy has been tested with the single shot laser weapon (**Type 3**), without any power ups.
 
 ### Stage 1: The Moon ###
 ![Stage 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Stage_01.png)

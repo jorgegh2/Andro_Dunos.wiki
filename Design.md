@@ -247,7 +247,8 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 55](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2055.png)|Enemy 55|2|6|7|test|
 |![Enemy 56](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2056.png)|Enemy 56|10|3|7|No shooting|
 |![Enemy 57](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2057.png)|Enemy 57|2|6|7|No shooting|
-|![Enemy 58](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2058.png)|Enemy 58|3|3|7|test|
+|![Enemy 58](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2058.png)|Enemy 58|3|3|7|No shooting, fast movement|
+|![Enemy 59](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2059.png)|Enemy 59|Cannot be hitted|1|7|It's a big enemy that appears with the boss 7|
 |![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2, 6, 7|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2 4|
 |![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png)|Mini Turret|2|1|1, 2, 4, 5, 6, 7|test|

@@ -239,14 +239,13 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 47](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2047.png)|Enemy 47|30|5|5, 6|Every shot it takes counts as if you hit the boss|
 |![Enemy 48](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2048.png)|Enemy 48|3|4|5|Invoked by the boss, shooting vertically|
 |![Enemy 49](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2049.png)|Enemy 49|10|2|6|test|
-|![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
 |![Enemy 50](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2050.png)|Enemy 50|10|1|6|A large centipede-alike creature comes from the ground and comes fast to the player|
 |![Enemy 51](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2051.png)|Enemy 51|5|1|6|A drill comes out of the ground vertically to the opposite side|
 |![Enemy 52](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2052.png)|Enemy 52|10|2|6|test|
 |![Enemy 53](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2053.png)|Enemy 53|5|6|6, 7|test|
 |![Enemy 54](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2054.png)|Enemy 54|5|4|6|Invoked by boss 6. Really fast movement, fast shots|
 |![Enemy 55](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2055.png)|Enemy 55|2|6|7|test|
-|![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2, 6|test|
+|![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2, 6, 7|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2 4|
 |![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png)|Mini Turret|2|1|1, 2, 4, 5, 6, 7|test|
 |![Shots Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher.png)|Shots Launcher|5|1|1, 4|test|
@@ -256,6 +255,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Gun](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Gun.png)|Gun|2|1|2|test|
 |![Vertical missile launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Vertical%20missile%20launcher.png)|Vertical missile launcher|2|1|2|test|
 |![Long turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Long%20turret.png)|Long turret|?|1|4|test|
+|![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
 |![Vertical slider](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Vertical%20slider.png)|Vertical slider|20|Variates|5|test|
 |![Super turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Super%20turret.png)|Super turret|5|1|6|test|
 |![Robotic turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Robotic%20turret.png)|Robotic turret|10|1|7|test|

@@ -182,6 +182,8 @@ To kill this boss, you need to hit his inferor, central and top part. It is hard
 
 #### Boss 7 ####
 
+![Boss 7](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Boss%207.png)
+
 ### FINAL BOSS! ###
 
 ### End credits ###

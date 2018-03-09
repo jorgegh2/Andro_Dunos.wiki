@@ -245,6 +245,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 53](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2053.png)|Enemy 53|5|6|6, 7|test|
 |![Enemy 54](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2054.png)|Enemy 54|5|4|6|Invoked by boss 6. Really fast movement, fast shots|
 |![Enemy 55](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2055.png)|Enemy 55|2|6|7|test|
+|![Enemy 56](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2056.png)|Enemy 56|10|3|7|test|
 |![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2, 6, 7|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2 4|
 |![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png)|Mini Turret|2|1|1, 2, 4, 5, 6, 7|test|

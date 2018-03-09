@@ -177,6 +177,9 @@ To kill this boss, you need to hit his inferor, central and top part. It is hard
 
 ### Stage 7: Core ###
 
+![Stage 07](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Stage%2007.png)
+![Stage 07 7](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Stage%2007%207.png)
+
 #### Boss 7 ####
 
 ### FINAL BOSS! ###

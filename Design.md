@@ -276,4 +276,4 @@ The player can move the spaceship in eight different directions:
 * **Diagonal between right and down**
 * **Diagonal between right and up**
 
-There is also a shooting button and a change weapon button. Furthermore, the players also have one button to insert coin and join game.
+There is also a **shooting button** and a **change weapon type** button. Furthermore, the players also have one button to insert coin and join game.

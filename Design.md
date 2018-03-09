@@ -242,6 +242,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 52](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2052.png)|Enemy 52|10|2|6|test|
 |![Enemy 53](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2053.png)|Enemy 53|5|6|6, 7|test|
 |![Enemy 54](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2054.png)|Enemy 54|5|4|6|Invoked by boss 6. Really fast movement, fast shots|
+|![Enemy 55](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2055.png)|Enemy 55|||7|test|
 |![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2, 6|test|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2 4|
 |![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png)|Mini Turret|2|1|1, 2, 4, 5, 6, 7|test|
@@ -254,6 +255,7 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Long turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Long%20turret.png)|Long turret|?|1|4|test|
 |![Vertical slider](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Vertical%20slider.png)|Vertical slider|20|Variates|5|test|
 |![Super turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Super%20turret.png)|Super turret|5|1|6|test|
+|![Robotic turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Robotic%20turret.png)|Robotic turret|||7|test|
 |![Mini boss lvl 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Mini%20boss%20lvl2.png)|Mini boss Level 2|180|1|2|Fast and unexpected movements|
 |![Mini boss 1 lvl 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%20lvl4.png)|Mini boss 1 level 4|50|1|4|When it takes 40 hits, his top and bottom parts fall off|
 |![Mini boss 2 lvl 4 5 6](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%202%20lvl%204.png)|Mini boss 2 level 4 5 and 6|50|1|4, 5|It leaves the gameplay really fast, so it's difficult to kill him|

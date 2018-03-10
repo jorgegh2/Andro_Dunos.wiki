@@ -207,6 +207,13 @@ Finally, when the boss gets desetroyed, it ends up like this:
 
 ![Boss defeated](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Final%20Boss/Final%20boss%20defeated.png)
 
+Now just kill the boss central part and the entire videogame is over!
+
+**Boss HP:** 200
+**Boss defeated HP:** 100
+
+**TOTAL HIT POINTS:** 300
+
 ### End credits ###
 Congratulations! You now have completed the game. The end credits, where you can see information and names about the creators (Visco Corporation), scroll down until you close the game.
 

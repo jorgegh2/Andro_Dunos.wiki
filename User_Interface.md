@@ -81,6 +81,12 @@
 
 ![Best score after](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Score%20after%20game.png)
 
+
+**9. End credits screen
+   * When the player completes the game, end credits will start to scroll down.
+
+![End credits screen]https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Final%20Boss/End%20credits.png()
+ 
 ## HUD Analysis ##
 ![HUD](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/HUD.png)
 

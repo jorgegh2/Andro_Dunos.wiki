@@ -309,7 +309,7 @@ There are **four** types of weapons in this videogame:
 
 ![Type 1](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%201.png)
 
-**Normal:** Two shots move horizontally to the right. When leveled up, there are more and bigger bullets, dealing more damage than usual.
+**Normal:** Two shots move horizontally to the right. When leveled up, there are more and bigger bullets.
 
 **Fintael:** Whenever the player shoots, a missile goes automatically launched to the target. When leveled up, the player can launch more missiles.
 
@@ -317,11 +317,11 @@ There are **four** types of weapons in this videogame:
 
 ![Type 2](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%202.png)
 
-**Reverse:**
+**Reverse:** One bullet is shot directly to the right, and another one directly to the left. When leveled up, there are bigger and more shots.
 
-**Hawk:** 
+**Hawk:** A bomb is dropped to the ground from the spaceship current position. When leveled up, there are more bombs and different directions.
 
-**Side:** 
+**Side:** Two shields are in the front of the ship in order to protect the player.
 
 ![ype 3](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%203.png)
 
@@ -338,6 +338,16 @@ There are **four** types of weapons in this videogame:
 **Laser:**
 
 **Rear:**
+
+Also, there is one super attack available for each type of weapon:
+
+**Type 1 Super attack:**
+
+**Type 2 Super attack:**
+
+**Type 3 Super attack:**
+
+**Type 4 Super attack:**
 
 ### Controls ###
 

@@ -309,11 +309,19 @@ There are **four** types of weapons in this videogame:
 
 ![Type 1](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%201.png)
 
+**Normal:** Two shots move horizontally to the right. When leveled up, there are more and bigger bullets, dealing more damage than usual.
 
+**Fintael:** Whenever the player shoots, a missile goes automatically launched to the target. When leveled up, the player can launch more missiles.
+
+ **Rolling:** Two protective balls move around the player really fast. They are used as shields.
 
 ![Type 2](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%202.png)
 
+**Reverse:**
 
+**Hawk:** 
+
+**Side:** 
 
 ![ype 3](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%203.png)
 

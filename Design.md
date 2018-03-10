@@ -304,6 +304,25 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Mini boss lvl 6](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Mini%20boss%20lvl%206.png)|Mini boss level 6|100|1|6|First the player needs to shoot his protective rocks, 50 hit points needed for it. Then another 50 hit points are needed to kill him. Launches missiles that follow the player|
 
 ## Gameplay ##
+
+There are **four** types of weapons in this videogame:
+
+![Type 1](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%201.png)
+
+
+
+![Type 2](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%202.png)
+
+
+
+![ype 3](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%203.png)
+
+
+
+![Type 4](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%204.png)
+
+
+
 ### Controls ###
 
 ![Neo Geo controls](https://github.com/jorgegh2/Project1/blob/master/docs/misc./neo_geo_mvs_cabinet_control_panel__3d__by_arcade_tv-db2t60r.jpg)

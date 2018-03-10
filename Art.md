@@ -1,6 +1,6 @@
 # **Mood Analysis:**
 
-About the art of Andro Dunos, we can easily identify his theme is science fiction due to the different elements, both enemies and objects too, that are related to space themes, such as the place where the action of the diverse levels is located, from the moon to the inside of an alien. The color palette that appears during the game varies according to the theme of the level, explained in the level art. Although, unfortunately, we have not been able to find any concept art, it is not difficult to realize the artistic influences of other games of his time of the same genre.
+About the art of Andro Dunos, we can easily identify his theme is science fiction due to the different elements, both enemies and objects, that are related to space themes, such as the place where the action of the diverse levels is located, from the moon to the inside of an alien. The color palette that appears during the game varies according to the theme of the level, explained in the level art. Although, unfortunately, we have not been able to find any concept art, it is not difficult to realize the artistic influences of other games of his time of the same genre.
 
 # **Level art:**
 

@@ -180,9 +180,20 @@ To kill this boss, you need to hit his inferor, central and top part. It is hard
 ![Stage 07](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Stage%2007.png)
 ![Stage 07 7](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Stage%2007%207.png)
 
+This level is pretty short. There are some new enemies, as always. There aren't many enemies as the level 6, for example, but they have higher hit points. When you complete the level, you will need to pass a short corridor with some walls that will try to make your spaaceship crash.
+
+**DIFFICULTY:** MEDIUM
+
 #### Boss 7 ####
 
 ![Boss 7](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Boss%207.png)
+
+**Estimated HP:** 80
+
+**Special ability:** The boss invokes two enemies. They only have 1 HP and they don't shot, just run after you to reach you and destroy the player. It is only used when the player still hasn't killed the boss in a long period of time.
+![Boss 1 SA](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Boss_SA.png)
+
+**Difficulty:** Very easy
 
 ### FINAL BOSS! ###
 

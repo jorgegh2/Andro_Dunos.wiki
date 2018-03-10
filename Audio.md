@@ -75,7 +75,7 @@
 
 # FX LIST #
 
-All Special Effects
+[All Special Effects](https://github.com/jorgegh2/Andro_Dunos/tree/master/Audio/Sound%20FX)
 
 ## Environment sounds
 

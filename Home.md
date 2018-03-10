@@ -34,4 +34,8 @@ In a not too distant future,  the humans have been able to develop the necessary
 
 **6. [Art](Art)**
 
-[Page](https://jorgegh2.github.io/Project1/)
+## Additional information ##
+
+**Trello:** https://trello.com/b/Kh1DxzsN/project-1-andro-dunos-goosebump-games
+
+**Webpage:** https://jorgegh2.github.io/Project1/

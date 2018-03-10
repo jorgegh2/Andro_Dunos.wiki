@@ -321,15 +321,15 @@ There are **four** types of weapons in this videogame:
 
 **Hawk:** A bomb is dropped to the ground from the spaceship current position. When leveled up, there are more bombs and different directions.
 
-**Side:** Two shields are in the front of the ship in order to protect the player.
+**Side:** Two shields are at the bottom and top of the spaceship, one for each part.
 
 ![ype 3](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%203.png)
 
-**Laser:**
+**Laser:** A single shot is fired from the spaceship position to the right. When leveled up, there are more bullets and the bullets move diagonally.
 
-**Normal:**
+**Normal:** One mini bomb is dropped from the spaceship's position, and it moves notably to the right.
 
-**Front:**
+**Front:** Two shields are in the front of the ship in order to protect the player.
 
 ![Type 4](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%204.png)
 

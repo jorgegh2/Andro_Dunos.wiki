@@ -341,13 +341,21 @@ There are **four** types of weapons in this videogame:
 
 Also, there is one super attack available for each type of weapon:
 
-**Type 1 Super attack:** 
+**Type 1 Super attack:** Many big-sized balls are fired to the right, at a tremendous speed, occupying a really big area. Also, there are a more little balls that are shot to the top and bottom part of the screen from the player's position.
 
-**Type 2 Super attack:**
+![Type 1 SA](https://github.com/jorgegh2/Project1/blob/master/docs/misc./Type%201%20SA.png)
 
-**Type 3 Super attack:**
+**Type 2 Super attack:** Lots of capsule-shaped bullets are shot to the right and the left, occupying a major part of the screen.
 
-**Type 4 Super attack:**
+![Type 2 SA](https://github.com/jorgegh2/Project1/blob/master/docs/misc./Type%202%20SA.png)
+
+**Type 3 Super attack:** Three thunderbolts rotate around the player's spaceship.
+
+![Type 3 SA](https://github.com/jorgegh2/Project1/blob/master/docs/misc./Type%203%20SA.png)
+
+**Type 4 Super attack:** So many explosions to the right part of the player's position, forming a cone-shaped area. After that, it happens the same one more time, like if it was a burst of two shots.
+
+![Type 4 SA](https://github.com/jorgegh2/Project1/blob/master/docs/misc./Type%204%20SA.png)
 
 ### Controls ###
 

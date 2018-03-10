@@ -1,6 +1,6 @@
 # MUSIC LIST #
 
-·**BGM 01:** Neo Geo Theme
+·**BGM 01:** [Neo Geo Theme](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/01_Neo_Geo_Logo.ogg)
 
  
 ·**BGM 02:** Andro Dunos Title

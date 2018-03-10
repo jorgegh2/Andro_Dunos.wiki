@@ -217,6 +217,8 @@ Now just kill the boss central part and the entire videogame is over!
 ### End credits ###
 Congratulations! You now have completed the game. The end credits, where you can see information and names about the creators (Visco Corporation), scroll down until you close the game.
 
+![End credits](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Final%20Boss/End%20credits.png)
+
 ## List of enemies ##
 |Image|Name|Hit points|Quantity|Appears in level...|Important features|
 |:---:|:--:|:--------:|:------:|:-----------:|:---------:|

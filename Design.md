@@ -225,23 +225,23 @@ Congratulations! You now have completed the game. The end credits, where you can
 |:---:|:--:|:--------:|:------:|:-----------:|:---------:|
 |![Enemy Power-up](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_Power_up.png)|Enemy Power-up|1|1|All levels|If hitted, it leaves a Power-up item|
 |![Enemy 01](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2001.png)|Enemy 1|1|4, 5|1, 2, 4, 5, 6|No shooting|
-|![Enemy 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2002.png)|Enemy 2|1|3|1, 2, 4, 6, 7|test|
+|![Enemy 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2002.png)|Enemy 2|1|3|1, 2, 4, 6, 7|-|
 |![Enemy 03](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2003.png)|Enemy 3|1|4, 5|1, 4|They appear and leave fast|
-|![Enemy 04](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2004.png)|Enemy 4|2|4, 7(only in Level 7)|1, 2, 4, 5, 7|test|
-|![Enemy 05](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2005.png)|Enemy 5|1|4|1, 2, 4, 6, 7|test|
-|![Enemy 06](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2006.png)|Enemy 6|5|1|1, 2, 4|test|
+|![Enemy 04](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2004.png)|Enemy 4|2|4, 7(only in Level 7)|1, 2, 4, 5, 7|-|
+|![Enemy 05](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2005.png)|Enemy 5|1|4|1, 2, 4, 6, 7|-|
+|![Enemy 06](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2006.png)|Enemy 6|5|1|1, 2, 4|-|
 |![Enemy 07](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2007.png)|Enemy 7|3|2, 3|1, 2, 4, 5, 6|Fires two missiles and leaves|
-|![Enemy 08](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2008.png)|Enemy 8|1|Variates|1, 2, 4, 6, 7|test|
-|![Enemy 09](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2009.png)|Enemy 9|1, 2|7, 3|1, 4, 5, 6, 7|test|
-|![Enemy 10](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2010.png)|Enemy 10|10|1|1|test|
-|![Enemy 11](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2011.png)|Enemy 11|2|3|1, 2, 4, 5, 7|test|
-|![Enemy 12](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2012.png)|Enemy 12|2|4|1|test|
+|![Enemy 08](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2008.png)|Enemy 8|1|Variates|1, 2, 4, 6, 7|-|
+|![Enemy 09](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2009.png)|Enemy 9|1, 2|7, 3|1, 4, 5, 6, 7|-|
+|![Enemy 10](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2010.png)|Enemy 10|10|1|1|-|
+|![Enemy 11](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2011.png)|Enemy 11|2|3|1, 2, 4, 5, 7|-|
+|![Enemy 12](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2012.png)|Enemy 12|2|4|1|-|
 |![Enemy 13](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2013.png)|Enemy 13|1|4|1, 4, 5|They appear and leave, without shooting|
 |![Enemy 14](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2014.png)|Enemy 14|40|1|1, 7|Spawns six Enemy 15|
-|![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2015.png)|Enemy 15|1|6|1, 7|test|
-|![Enemy 17](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2017.png)|Enemy 17|10|1|1, 6|test|
-|![Enemy 18](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2018.png)|Enemy 18|2|3|2, 6|test|
-|![Enemy 19](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2019.png)|Enemy 19|5|1|2|test|
+|![Enemy 15](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2015.png)|Enemy 15|1|6|1, 7|-|
+|![Enemy 17](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy%2017.png)|Enemy 17|10|1|1, 6|-|
+|![Enemy 18](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2018.png)|Enemy 18|2|3|2, 6|-|
+|![Enemy 19](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Enemy%2019.png)|Enemy 19|5|1|2|-|
 |![Enemy 20](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2020.png)|Enemy 20|1|4, 6|3|No shooting|
 |![Enemy 21](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2021.png)|Enemy 21|4|1|3|No shooting|
 |![Enemy 22](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2022.png)|Enemy 22|5|1|3|No shooting|
@@ -250,52 +250,52 @@ Congratulations! You now have completed the game. The end credits, where you can
 |![Enemy 25](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2025.png)|Enemy 25|2|Variates|Variates|No shooting|
 |![Enemy 26](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2026.png)|Enemy 26|10 headshots|1|3|No shooting|
 |![Enemy 27](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2027.png)|Enemy 27|4|Variates|3|No shooting|
-|![Enemy 28](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2028.png)|Enemy 28|5|1|3|Long lick|
+|![Enemy 28](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2028.png)|Enemy 28|5|1|3|Long lick attack|
 |![Enemy 29](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2029.png)|Enemy 29|3|Variates|3|No shooting|
-|![Enemy 30](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2030.png)|Enemy 30|5|1|3|test|
+|![Enemy 30](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2030.png)|Enemy 30|5|1|3|-|
 |![Enemy 31](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2031.png)|Enemy 31|5|3|3|No shooting|
-|![Enemy 32](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2032.png)|Enemy 32|3|1|3|test|
-|![Enemy 33](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2033.png)|Enemy 33|4|3|3|test|
+|![Enemy 32](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2032.png)|Enemy 32|3|1|3|-|
+|![Enemy 33](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2033.png)|Enemy 33|4|3|3|-|
 |![Enemy 34](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2034.png)|Enemy 34|5|9|3|No shooting|
 |![Enemy 35](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%203/Enemy%2035.png)|Enemy 35|1|6|3|No shooting|
-|![Enemy 36](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2036.png)|Enemy 36|6|2, 4|4|test|
+|![Enemy 36](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2036.png)|Enemy 36|6|2, 4|4|-|
 |![Enemy 37](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2037.png)|Enemy 37|1|4|4|No shooting|
 |![Enemy 38](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Enemy%2038.png)|Enemy 38|1|4|4|No shooting, invoked by the boss|
 |![Enemy 39](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2039.png)|Enemy 39|2|Variates|5|No shooting|
 |![Enemy 40](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2040.png)|Enemy 40|2|Variates|5, 6|No shooting, fast speed|
-|![Enemy 41](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2041.png)|Enemy 41|3|4|5, 6|test|
-|![Enemy 42](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2042.png)|Enemy 42|6|Variates|5|test|
+|![Enemy 41](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2041.png)|Enemy 41|3|4|5, 6|-|
+|![Enemy 42](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2042.png)|Enemy 42|6|Variates|5|-|
 |![Enemy 43](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2043.png)|Enemy 43|2|Variates|5|No shooting|
 |![Enemy 44](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2044.png)|Enemy 44|10|1|5|They only shoot when they aren't moving|
 |![Enemy 45](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2045.png)|Enemy 45|2|4|5|No shooting|
 |![Enemy 46](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2046.png)|Enemy 46|1|Variates|5, 6|Really fast and unexpected movement towards the player|
 |![Enemy 47](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2047.png)|Enemy 47|30|5|5, 6|Every shot it takes counts as if you hit the boss|
 |![Enemy 48](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Enemy%2048.png)|Enemy 48|3|4|5|Invoked by the boss, shooting vertically|
-|![Enemy 49](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2049.png)|Enemy 49|10|2|6|test|
+|![Enemy 49](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2049.png)|Enemy 49|10|2|6|-|
 |![Enemy 50](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2050.png)|Enemy 50|10|1|6|A large centipede-alike creature comes from the ground and comes fast to the player|
 |![Enemy 51](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2051.png)|Enemy 51|5|1|6|A drill comes out of the ground vertically to the opposite side|
-|![Enemy 52](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2052.png)|Enemy 52|10|2|6|test|
-|![Enemy 53](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2053.png)|Enemy 53|5|6|6, 7|test|
+|![Enemy 52](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2052.png)|Enemy 52|10|2|6|-|
+|![Enemy 53](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2053.png)|Enemy 53|5|6|6, 7|-|
 |![Enemy 54](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Enemy%2054.png)|Enemy 54|5|4|6|Invoked by boss 6. Really fast movement, fast shots|
-|![Enemy 55](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2055.png)|Enemy 55|2|6|7|test|
+|![Enemy 55](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2055.png)|Enemy 55|2|6|7|-|
 |![Enemy 56](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2056.png)|Enemy 56|10|3|7|No shooting|
 |![Enemy 57](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2057.png)|Enemy 57|2|6|7|No shooting|
 |![Enemy 58](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2058.png)|Enemy 58|3|3|7|No shooting, fast movement|
 |![Enemy 59](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Enemy%2059.png)|Enemy 59|Cannot be hitted|1|7|It's a big enemy that appears with the boss 7|
-|![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2, 6, 7|test|
+|![Edge Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Edge_Launcher.png)|Edge Launcher|6|1|1, 2, 6, 7|-|
 |![Enemy Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Enemy_03_Launcher.png)|Enemy Launcher|8|1|1, 2, 4|Launches four Enemy 3 in Level 1 2 4, four Enemy 5 in Level 2 4|
-|![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png)|Mini Turret|2|1|1, 2, 4, 5, 6, 7|test|
-|![Shots Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher.png)|Shots Launcher|5|1|1, 4|test|
-|![Shots Launcher 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher_02.png)|Shots Launcher 2|3|1|1, 2|test|
-|![Vertical Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Vertical_Launcher.png)|Vertical Launcher|10|1|1|test|
-|![Absorber](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Absorber.png)|Absorber|7|1|2, 6|test|
-|![Gun](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Gun.png)|Gun|2|1|2|test|
-|![Vertical missile launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Vertical%20missile%20launcher.png)|Vertical missile launcher|2|1|2|test|
-|![Long turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Long%20turret.png)|Long turret|?|1|4|test|
-|![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|test|
-|![Vertical slider](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Vertical%20slider.png)|Vertical slider|20|Variates|5|test|
-|![Super turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Super%20turret.png)|Super turret|5|1|6|test|
-|![Robotic turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Robotic%20turret.png)|Robotic turret|10|1|7|test|
+|![Mini Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Mini_Turret.png)|Mini Turret|2|1|1, 2, 4, 5, 6, 7|-|
+|![Shots Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher.png)|Shots Launcher|5|1|1, 4|-|
+|![Shots Launcher 02](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Shots_Launcher_02.png)|Shots Launcher 2|3|1|1, 2|-|
+|![Vertical Launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Vertical_Launcher.png)|Vertical Launcher|10|1|1|-|
+|![Absorber](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Absorber.png)|Absorber|7|1|2, 6|-|
+|![Gun](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Gun.png)|Gun|2|1|2|-|
+|![Vertical missile launcher](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Vertical%20missile%20launcher.png)|Vertical missile launcher|2|1|2|-|
+|![Long turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Long%20turret.png)|Long turret|10|1|4|-|
+|![Big Turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%201/Big_Turret.png)|Big Turret|15|1|1, 2|-|
+|![Vertical slider](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%205/Vertical%20slider.png)|Vertical slider|20|Variates|5|-|
+|![Super turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%206/Super%20turret.png)|Super turret|5|1|6|-|
+|![Robotic turret](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%207/Robotic%20turret.png)|Robotic turret|10|1|7|-|
 |![Mini boss lvl 2](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%202/Mini%20boss%20lvl2.png)|Mini boss Level 2|180|1|2|Fast and unexpected movements|
 |![Mini boss 1 lvl 4](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%20lvl4.png)|Mini boss 1 level 4|50|1|4|When it takes 40 hits, his top and bottom parts fall off|
 |![Mini boss 2 lvl 4 5 6](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Level%204/Mini%20boss%202%20lvl%204.png)|Mini boss 2 level 4 5 and 6|50|1|4, 5|It leaves the gameplay really fast, so it's difficult to kill him|

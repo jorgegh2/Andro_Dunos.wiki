@@ -199,7 +199,13 @@ This level is pretty short. There are some new enemies, as always. There aren't 
 
 ![Final boss](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Final%20Boss/Final%20boss.png)
 
-The finall boss is the thoughest enemy of all game. He launches blue little spheres, medium-sized missiles and has five spaceships that launch extre-sized lasers ![Final boss enemy laser](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Final%20Boss/Final%20boss%20enemy%20laser.png). Whenever they launch these lasers, they do it three times every time this happens. After that, the Final Boss moves really fast towards your position.
+The finall boss is the thoughest enemy of all game. He launches blue little spheres, medium-sized missiles and has five spaceships that launch extre-sized lasers ![Final boss enemy laser](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Final%20Boss/Final%20boss%20enemy%20laser.png). Whenever they launch these lasers, they do it three times every time this happens. After that, the Final Boss moves really fast towards your position. This attack looks like so:
+
+![Final boss](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Final%20Boss/Final%20boss%20special%20ability.png)
+
+Finally, when the boss gets desetroyed, it ends up like this:
+
+![Boss defeated](https://github.com/jorgegh2/Project1/blob/master/docs/Levels/Final%20Boss/Final%20boss%20defeated.png)
 
 ### End credits ###
 Congratulations! You now have completed the game. The end credits, where you can see information and names about the creators (Visco Corporation), scroll down until you close the game.

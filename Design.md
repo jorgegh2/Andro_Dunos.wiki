@@ -325,11 +325,19 @@ There are **four** types of weapons in this videogame:
 
 ![ype 3](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%203.png)
 
+**Laser:**
 
+**Normal:**
+
+**Front:**
 
 ![Type 4](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%204.png)
 
+**Way:** 
 
+**Laser:**
+
+**Rear:**
 
 ### Controls ###
 

@@ -333,11 +333,11 @@ There are **four** types of weapons in this videogame:
 
 ![Type 4](https://github.com/jorgegh2/Project1/blob/master/docs/User_Interface/Type%204.png)
 
-**Way:** 
+**Way:** Two bullets move to the right with a cone-alike shape. When leveled up, there are more and bigger bullets.
 
-**Laser:**
-
-**Rear:**
+**Laser:** Two bullets move upwards and downwards the player's position, one bullet per part. When leveled up, more bullets are added and they move diagonally to the left.
+ 
+**Rear:** There are two shields at the back of the player's spaceship.
 
 Also, there is one super attack available for each type of weapon:
 

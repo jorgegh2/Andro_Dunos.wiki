@@ -341,7 +341,7 @@ There are **four** types of weapons in this videogame:
 
 Also, there is one super attack available for each type of weapon:
 
-**Type 1 Super attack:**
+**Type 1 Super attack:** 
 
 **Type 2 Super attack:**
 

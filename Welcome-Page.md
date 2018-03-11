@@ -36,6 +36,6 @@ In a not too distant future,  the humans have been able to develop the necessary
 
 ## Additional information ##
 
-**Trello:** https://trello.com/b/Kh1DxzsN/project-1-andro-dunos-goosebump-games
+**[Trello](https://trello.com/b/Kh1DxzsN/project-1-andro-dunos-goosebump-games)**
 
-**Webpage:** https://jorgegh2.github.io/Andro_Dunos/
+**[Webpage](https://jorgegh2.github.io/Andro_Dunos/)**

@@ -22,17 +22,17 @@ In a not too distant future,  the humans have been able to develop the necessary
 
 ## Index ##
 
-**1. [Welcome Page](Welcome_Page)**
+**1. [Welcome Page](https://github.com/jorgegh2/Andro_Dunos/wiki/Welcome-Page)**
 
-**2. [General Analysis](General_Analysis)**
+**2. [General Analysis](https://github.com/jorgegh2/Andro_Dunos/wiki/General_Analysis)**
 
-**3. [Design](Design)**
+**3. [Design](https://github.com/jorgegh2/Andro_Dunos/wiki/Design)**
 
-**4. [User Interface](User_Interface)**
+**4. [User Interface](https://github.com/jorgegh2/Andro_Dunos/wiki/User_Interface)**
 
-**5. [Audio](Audio)**
+**5. [Audio](https://github.com/jorgegh2/Andro_Dunos/wiki/Audio)**
 
-**6. [Art](Art)**
+**6. [Art](https://github.com/jorgegh2/Andro_Dunos/wiki/Art)**
 
 ## Additional information ##
 

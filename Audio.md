@@ -90,11 +90,11 @@
 * [Boss_6_APPEARS](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_6_APPEARS.wav)
 * [Boss_6_Lower_Part_EXPLOSION](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_6_Lower_Part_EXPLOSION.wav)
 * [Boss_7_MOVING_Core_rotation_Loop](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_7_MOVING_Core_rotation_Loop.wav)
-* [Boss_7_Moving_Laser_ACTIVE_Loop]
-* [Boss_Death(1,2,4,5,6,7,8)]
-* [Boss_Final_Thug_Shot]
-* [Boss_Final_pre_explosion_Explosion_sound]
-* [Boss_Midboss_preDeath_EXPLOSION]
+* [Boss_7_Moving_Laser_ACTIVE_Loop](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_7_Moving_Laser_ACTIVE_Loop.wav)
+* [Boss_Death(1,2,4,5,6,7,8)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_Death(1%2C2%2C4%2C5%2C6%2C7%2C8).wav)
+* [Boss_Final_Thug_Shot](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_Final_Thug_Shot.wav)
+* [Boss_Final_pre_explosion_Explosion_sound](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_Final_pre_explosion_Explosion_sound.wav)
+* [Boss_Midboss_preDeath_EXPLOSION](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_Midboss_preDeath_EXPLOSION.wav)
 * [Boss_Midboss_lvl2_UNTIL_DEATH_toloop]
 
 ## Power Up sounds

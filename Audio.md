@@ -95,22 +95,22 @@
 * [Boss_Final_Thug_Shot](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_Final_Thug_Shot.wav)
 * [Boss_Final_pre_explosion_Explosion_sound](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_Final_pre_explosion_Explosion_sound.wav)
 * [Boss_Midboss_preDeath_EXPLOSION](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_Midboss_preDeath_EXPLOSION.wav)
-* [Boss_Midboss_lvl2_UNTIL_DEATH_toloop]
+* [Boss_Midboss_lvl2_UNTIL_DEATH_toloop](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Midboss_lvl2_UNTIL_DEATH_toloop.wav)
 
 ## Power Up sounds
 
-* Bonus_PickUp
-* Extra_Life_Pick_Up
-* Power_Up_Picked
-* Power_Up_UNIT_SHIELDS_EQUIPPED
-* Power_Up_UNIT_SHIELDS_EQUIPPING
+* Bonus_PickUp(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Bonus_Pickup.wav)
+* Extra_Life_Pick_Up(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Extra_Life_Pick_Up.wav)
+* Power_Up_Picked(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Power_Up_Picked.wav)
+* Power_Up_UNIT_SHIELDS_EQUIPPED(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Power_Up_UNIT_SHIELDS_EQUIPPED.wav)
+* Power_Up_UNIT_SHIELDS_EQUIPPING(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Power_Up_UNIT_SHIELDS_EQUIPPING.wav)
 
 ## UI sounds
 
-* COIN_inserted
-* Continue_Seconds_COUNTER
-* HighScore_Name_Entry_Letter_PASS
-* HighScore_Name_Entry_Letter_SELECT
-* Intro_cinematic_both_ships_Start_ENGINES
+* [COIN_inserted](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/COIN_inserted.wav)
+* [Continue_Seconds_COUNTER](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Continue_Seconds_COUNTER.wav)
+* [HighScore_Name_Entry_Letter_PASS](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/HighScore_Name_Entry_Letter_PASS.wav)
+* [HighScore_Name_Entry_Letter_SELECT](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/HighScore_Name_Entry_Letter_SELECT.wav)
+* [Intro_cinematic_both_ships_Start_ENGINES](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Intro_cinematic_both_ships_Start_ENGINES.wav)
 
 Go to **[Home](https://github.com/jorgegh2/Andro_Dunos/wiki)**

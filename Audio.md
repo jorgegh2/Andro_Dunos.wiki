@@ -12,11 +12,11 @@
 |**BGM 09:**|[Stage 2 - Mechanized Unit (intro)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/07_Stage_2-Mechanized-Unit-Intro.ogg)|
 |**BGM 10:**|[Stage 2 - Mechanized Unit](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/05_Boss_1_(Stage%201%2C%205)-Loop.ogg)|
 |**BGM 11:**|[Stage 2 - Mechanized Unit mini boss theme / Stage 4 - Caven](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/11_Stage_4%20-Caven-Loop.ogg)|
-|**BGM 12:**|[Stage 2 % 4  - Boss Theme](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/08_Boss_2_(Stage%202%2C%204)-Loop.ogg)|
+|**BGM 12:**|[Stage 2 & 4  - Boss Theme](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/08_Boss_2_(Stage%202%2C%204)-Loop.ogg)|
 |**BGM 13:**|[Stage 3 - Alien (Intro)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/09_Stage_3-Alien-Intro.ogg)|
 |**BGM 14:**|[Stage 3 - Alien](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/09_Stage_3-Alien-Loop.ogg)|
-|**BGM 15:**|[Stage 3 % 6 - Boss Theme (Intro)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/10_Boss_3_(Stage%203%2C%206)-Intro.ogg)|
-|**BGM 16:**|[Stage 3 % 6 - Boss Theme](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/10_Boss_3_(Stage%203%2C%206)-Loop.ogg)|
+|**BGM 15:**|[Stage 3 & 6 - Boss Theme (Intro)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/10_Boss_3_(Stage%203%2C%206)-Intro.ogg)|
+|**BGM 16:**|[Stage 3 & 6 - Boss Theme](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/10_Boss_3_(Stage%203%2C%206)-Loop.ogg)|
 |**BGM 17:**|[Stage 4 - Caven (Intro)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/11_Stage_4%20-Caven-Intro.ogg)|
 |**BGM 18:**|[Stage 5 - Meteorite](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/12_Stage_5-Meteorite-Loop.ogg)|
 |**BGM 19:**|[Stage 6 - Secret Base (Intro)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/13_Stage_6%20-Secret-Base-Intro.ogg)|

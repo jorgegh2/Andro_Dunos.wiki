@@ -71,8 +71,7 @@
 (https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_Green_Rockets_LAUNCHED.wav)
 * [Enemy_Medium_EXPLOSION]
 (https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_Medium_EXPLOSION.wav)
-* [Enemy_Small_EXPLOSION]
-(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_Small_EXPLOSION.wav)
+* [Enemy_Small_EXPLOSION](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_Small_EXPLOSION.wav)
 * Enemy_WHITE_SPRITE_Hit
 * Enemy_lvl_3_SHOOTING_sound
 * Enemy_lvl1_3_shooter_Shot_SOUND

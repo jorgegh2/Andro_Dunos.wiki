@@ -380,3 +380,5 @@ The player can move the spaceship in eight different directions:
 * **Diagonal between right and up**
 
 There is also a **shooting button** and a **change weapon type** button. Furthermore, the players also have one button to insert coin and join game.
+
+Go to **[Home](https://github.com/jorgegh2/Andro_Dunos/wiki)**

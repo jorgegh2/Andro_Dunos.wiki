@@ -60,14 +60,19 @@
 * [Level_Exit_after_Succes_(Speed_of_light)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Level_Exit_after_Succes_(Speed_of_light).wav)
 * [Main_Ships_Ally_BOMB_hit](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Main_Ships_Ally_BOMB_hit.wav)
 * [Main_Ships_Ally_missile_EXPLOSION](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Main_Ships_Ally_missile_EXPLOSION.wav)
-* Main_Ships_Protective_Units_DESTROYED
-* Player_Death_Explosion
+* [Main_Ships_Protective_Units_DESTROYED]
+(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Main_Ships_Protective_Units_DESTROYED.wav)
+* [Player_Death_Explosion]
+(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Player_Death_Explosion.wav)
 
 ## Enemies sounds
 
-* Enemy_Green_Rockets_LAUNCHED
-* Enemy_Medium_EXPLOSION
-* Enemy_Small_EXPLOSION
+* [Enemy_Green_Rockets_LAUNCHED]
+(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_Green_Rockets_LAUNCHED.wav)
+* [Enemy_Medium_EXPLOSION]
+(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_Medium_EXPLOSION.wav)
+* [Enemy_Small_EXPLOSION]
+(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_Small_EXPLOSION.wav)
 * Enemy_WHITE_SPRITE_Hit
 * Enemy_lvl_3_SHOOTING_sound
 * Enemy_lvl1_3_shooter_Shot_SOUND

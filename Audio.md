@@ -20,8 +20,8 @@
 |**BGM 17:**|[Stage 4 - Caven (Intro)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/11_Stage_4%20-Caven-Intro.ogg)|![](https://github.com/jorgegh2/Andro_Dunos/blob/master/Sprites/AudioWiki_Screenshots/Screenshot_20180311-210147.png)
 |**BGM 18:**|[Stage 5 - Meteorite](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/12_Stage_5-Meteorite-Loop.ogg)|![](https://github.com/jorgegh2/Andro_Dunos/blob/master/Sprites/AudioWiki_Screenshots/Screenshot_20180311-210226.png)
 |**BGM 19:**|[Stage 6 - Secret Base (Intro)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/13_Stage_6%20-Secret-Base-Intro.ogg)|![](https://github.com/jorgegh2/Andro_Dunos/blob/master/Sprites/AudioWiki_Screenshots/Screenshot_20180311-210311.png)
-|**BGM 20:**|[Stage 6 - Secret Base ](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/13_Stage_6-Secret-Base-Loop.ogg)|
-|**BGM 21:**|[Stage 7 - Core](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/14_Stage_7-Core-Loop.ogg)
+|**BGM 20:**|[Stage 6 - Secret Base ](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/13_Stage_6-Secret-Base-Loop.ogg)|![](https://github.com/jorgegh2/Andro_Dunos/blob/master/Sprites/AudioWiki_Screenshots/Screenshot_20180311-210311.png)
+|**BGM 21:**|[Stage 7 - Core](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/14_Stage_7-Core-Loop.ogg)![](https://github.com/jorgegh2/Andro_Dunos/blob/master/Sprites/AudioWiki_Screenshots/Screenshot_20180311-210329.png)
 |**BGM 22:**|[Stage 7 & Final Boss - Boss Theme ](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/15_Boss_4_(Stage_7)-Loop.ogg)|
 |**BGM 23:**|[Escape ](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/16_Escape-Loop.ogg)
 |**BGM 24:**|[Game Over](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/18_Game_Over.ogg)|![](https://github.com/jorgegh2/Andro_Dunos/blob/master/Sprites/AudioWiki_Screenshots/GO.png)

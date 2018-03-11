@@ -9,7 +9,7 @@ In a not too distant future,  the humans have been able to develop the necessary
 
 ## Index ##
 
-**1. [Welcome Page](https://github.com/jorgegh2/Andro_Dunos/wiki/Welcome-Page)**
+**1. [Home](https://github.com/jorgegh2/Andro_Dunos/wiki)**
 
 **2. [General Analysis](https://github.com/jorgegh2/Andro_Dunos/wiki/General_Analysis)**
 

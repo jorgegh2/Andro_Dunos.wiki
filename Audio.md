@@ -2,15 +2,15 @@
 |Music Number|Song Name|Level where it is played|
 |:----------:|:-------:|:---------------------:|
 |**BGM 01:**|[Neo Geo Theme](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/01_Neo_Geo_Logo.ogg)|
-|**BGM 02:**|[Andro Dunos Title](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/02_Title.ogg)|
+|**BGM 02:**|[Andro Dunos Title](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/02_Title.ogg)|![](https://github.com/jorgegh2/Andro_Dunos/blob/master/Sprites/AudioWiki_Screenshots/Screenshot_20180311-205624.png)
 |**BGM 03:**|[Tutorial/Credits](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/17_Credits.ogg)|
 |**BGM 04:**|[Take Off](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/03_Take_Off.ogg)|
-|**BGM 05:**|[Stage 1 - The Moon](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/04_Stage_1%20-The%20Moon-Loop.ogg)|
-|**BGM 06:**|[Stage 1 & 5  - Boss Theme (Intro)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/05_Boss_1_(Stage%201%2C%205)-Intro.ogg)|
-|**BGM 07:**|[Stage 1 & 5 -  Boss Theme](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/05_Boss_1_(Stage%201%2C%205)-Loop.ogg)|
+|**BGM 05:**|[Stage 1 - The Moon](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/04_Stage_1%20-The%20Moon-Loop.ogg)|![](https://github.com/jorgegh2/Andro_Dunos/blob/master/Sprites/AudioWiki_Screenshots/Screenshot_20180311-205727.png)
+|**BGM 06:**|[Stage 1 & 5  - Boss Theme (Intro)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/05_Boss_1_(Stage%201%2C%205)-Intro.ogg)|![](https://github.com/jorgegh2/Andro_Dunos/blob/master/Sprites/AudioWiki_Screenshots/Screenshot_20180311-205742.png)
+|**BGM 07:**|[Stage 1 & 5 -  Boss Theme](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/05_Boss_1_(Stage%201%2C%205)-Loop.ogg)|![](https://github.com/jorgegh2/Andro_Dunos/blob/master/Sprites/AudioWiki_Screenshots/Screenshot_20180311-205742.png)
 |**BGM 08:**|[Stage Clear](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/06_Stage_Clear.ogg)|
-|**BGM 09:**|[Stage 2 - Mechanized Unit (intro)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/07_Stage_2-Mechanized-Unit-Intro.ogg)|
-|**BGM 10:**|[Stage 2 - Mechanized Unit](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/05_Boss_1_(Stage%201%2C%205)-Loop.ogg)|
+|**BGM 09:**|[Stage 2 - Mechanized Unit (intro)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/07_Stage_2-Mechanized-Unit-Intro.ogg)|![](https://github.com/jorgegh2/Andro_Dunos/blob/master/Sprites/AudioWiki_Screenshots/Screenshot_20180311-205851.png)
+|**BGM 10:**|[Stage 2 - Mechanized Unit](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/05_Boss_1_(Stage%201%2C%205)-Loop.ogg)|![](https://github.com/jorgegh2/Andro_Dunos/blob/master/Sprites/AudioWiki_Screenshots/Screenshot_20180311-205900.png)
 |**BGM 11:**|[Stage 2 - Mechanized Unit mini boss theme / Stage 4 - Caven](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/11_Stage_4%20-Caven-Loop.ogg)|
 |**BGM 12:**|[Stage 2 & 4  - Boss Theme](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/08_Boss_2_(Stage%202%2C%204)-Loop.ogg)|
 |**BGM 13:**|[Stage 3 - Alien (Intro)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/09_Stage_3-Alien-Intro.ogg)|

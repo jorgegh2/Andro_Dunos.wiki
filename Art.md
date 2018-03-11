@@ -36,4 +36,4 @@ After entering the secret base, you arrive to the core. The art of this level is
 
 This level itself does not count as a level, but it is the continuation of the end of the previous level, where you escape from the core that is being destroyed and finally you fight against the last boss. This has two phases where the first is inside a machine, so diagonal lines predominate to create tension and instability, and in the second phase predominates the concave lines of the enemy with a red color to identify which is the central part of the boss.
 
-Go to **[Home](https://github.com/jorgegh2/Andro_Dunos/wiki)
+Go to **[Home](https://github.com/jorgegh2/Andro_Dunos/wiki)**

@@ -76,26 +76,26 @@
 
 ## Boss sounds
 
-* Boss_1_PADS_DEATTACH
-* Boss_1_Pads_ATTACH_to_core
-* Boss_1_Shooting_sound
-* Boss_2_LASER_SHOTS
-* Boss_2_machine_gun_SHOTS
-* Boss_2_yellow_towers_end_CLOSING_MOVEMENT
-* Boss_3_Death
-* Boss_3_Punch_ATTACK_START
-* Boss_4_1st_stage_MOVEMENT_Loop
-* Boss_4_FLAMETHROWER_Sound
-* Boss_4_Stage_2_OVAL_LASER_SHOT
-* Boss_6_APPEARS
-* Boss_6_Lower_Part_EXPLOSION
-* Boss_7_MOVING_Core_rotation_Loop
-* Boss_7_Moving_Laser_ACTIVE_Loop
-* Boss_Death(1,2,4,5,6,7,8)
-* Boss_Final_Thug_Shot
-* Boss_Final_pre_explosion_Explosion_sound
-* Boss_Midboss_preDeath_EXPLOSION
-* Boss_Midboss_lvl2_UNTIL_DEATH_toloop
+* [Boss_1_PADS_DEATTACH](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_1_PADS_DEATTACH.wav)
+* [Boss_1_Pads_ATTACH_to_core](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_1_Pads_ATTACH_to_core.wav)
+* [Boss_1_Shooting_sound](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_1_Shooting_sound.wav)
+* [Boss_2_LASER_SHOTS](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_2_LASER_SHOTS.wav)
+* [Boss_2_machine_gun_SHOTS](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_2_machine_gun_SHOTS.wav)
+* [Boss_2_yellow_towers_end_CLOSING_MOVEMENT]
+* [Boss_3_Death](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Boss_3_Death.wav)
+* [Boss_3_Punch_ATTACK_START]
+* [Boss_4_1st_stage_MOVEMENT_Loop]
+* [Boss_4_FLAMETHROWER_Sound]
+* [Boss_4_Stage_2_OVAL_LASER_SHOT]
+* [Boss_6_APPEARS]
+* [Boss_6_Lower_Part_EXPLOSION]
+* [Boss_7_MOVING_Core_rotation_Loop]
+* [Boss_7_Moving_Laser_ACTIVE_Loop]
+* [Boss_Death(1,2,4,5,6,7,8)]
+* [Boss_Final_Thug_Shot]
+* [Boss_Final_pre_explosion_Explosion_sound]
+* [Boss_Midboss_preDeath_EXPLOSION]
+* [Boss_Midboss_lvl2_UNTIL_DEATH_toloop]
 
 ## Power Up sounds
 

@@ -1,6 +1,6 @@
 # MUSIC LIST #
-|Music Number|Song Name|Place where it's played|Other places where it is played|
-|:----------:|:-------:|:---------------------:|:-----------------------------:|
+|Music Number|Song Name|Level where it is played|
+|:----------:|:-------:|:---------------------:|
 |**BGM 01:**|[Neo Geo Theme](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/01_Neo_Geo_Logo.ogg)|
 |**BGM 02:**|[Andro Dunos Title](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/02_Title.ogg)|
 |**BGM 03:**|[Tutorial/Credits](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/17_Credits.ogg)|

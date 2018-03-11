@@ -37,7 +37,7 @@
 * [Environment_lvl2_Elevator_REACHES_END](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_lvl2_Elevator_REACHES_END.wav)
 * [Environment_lvl2_elevator_START](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_lvl2_elevator_START.wav)
 * [Environment_lvl2_Roof_STARTS_falling_and_REACHES_ground](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_lvl2_Roof_STARTS_falling_and_REACHES_ground.wav)
-* [Environment_lvl4_roof_FALLING](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_lvl4_roof_FALLING.wav
+* [Environment_lvl4_roof_FALLING](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_lvl4_roof_FALLING.wav)
 * [Environment_lvl4_Thunder](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_lvl4_Thunder.wav)
 * [Environment_Structures_RISING](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_Structures_RISING.wav)
 * [Environment_Vertical_Gravity_Laser_ACTIONING_gravity_change_Loop](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_Vertical_Gravity_Laser_ACTIONING_%20gravity_change_Loop.wav)
@@ -59,7 +59,7 @@
 * [Level_Exit_Ship_jumping_Speed_of_Light](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Level_Exit_Ship_jumping_Speed_of_Light.wav)
 * [Level_Exit_after_Succes_(Speed_of_light)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Level_Exit_after_Succes_(Speed_of_light).wav)
 * [Main_Ships_Ally_BOMB_hit](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Main_Ships_Ally_BOMB_hit.wav)
-* Main_Ships_Ally_missile_EXPLOSION
+* [Main_Ships_Ally_missile_EXPLOSION](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Main_Ships_Ally_missile_EXPLOSION.wav)
 * Main_Ships_Protective_Units_DESTROYED
 * Player_Death_Explosion
 

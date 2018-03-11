@@ -158,3 +158,5 @@
 * HighScore_Name_Entry_Letter_PASS
 * HighScore_Name_Entry_Letter_SELECT
 * Intro_cinematic_both_ships_Start_ENGINES
+
+Go to **[Home](https://github.com/jorgegh2/Andro_Dunos/wiki)

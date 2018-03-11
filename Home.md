@@ -7,19 +7,6 @@ In a not too distant future,  the humans have been able to develop the necessary
 
 ![AndroDunos_Logo](https://edgeemu.net/screenshots/mame/Named_Titles/androdun.png)
 
-## Team ##
-
-
-**Management:** [Jorge Gemas](https://github.com/jorgegh2)
-
-**Art/Design:** [Nadine Gutiérrez](https://github.com/Nadine044)
-
-**Code:** [Martí Torras](https://github.com/martitorras)
-
-**QA:** [Gerard Marcos](https://github.com/vsRushy)
-
-![_Team Photo_](https://iforo.3djuegos.com/files_foros/7w/7wiy.jpg)
-
 ## Index ##
 
 **1. [Welcome Page](https://github.com/jorgegh2/Andro_Dunos/wiki/Welcome-Page)**
@@ -33,6 +20,20 @@ In a not too distant future,  the humans have been able to develop the necessary
 **5. [Audio](https://github.com/jorgegh2/Andro_Dunos/wiki/Audio)**
 
 **6. [Art](https://github.com/jorgegh2/Andro_Dunos/wiki/Art)**
+
+
+## Team ##
+
+
+**Management:** [Jorge Gemas](https://github.com/jorgegh2)
+
+**Art/Design:** [Nadine Gutiérrez](https://github.com/Nadine044)
+
+**Code:** [Martí Torras](https://github.com/martitorras)
+
+**QA:** [Gerard Marcos](https://github.com/vsRushy)
+
+![_Team Photo_](https://iforo.3djuegos.com/files_foros/7w/7wiy.jpg)
 
 ## Additional information ##
 

@@ -369,7 +369,7 @@ Also, there is one super attack available for each type of weapon:
 
 ![Neo Geo controls](https://github.com/jorgegh2/Project1/blob/master/docs/misc./neo_geo_mvs_cabinet_control_panel__3d__by_arcade_tv-db2t60r.jpg)
 
-The player can move the spaceship in eight different directions:
+The player can move the spaceship in eight different directions with the joystick:
 * **Right**
 * **Left**
 * **Down**
@@ -379,6 +379,6 @@ The player can move the spaceship in eight different directions:
 * **Diagonal between right and down**
 * **Diagonal between right and up**
 
-There is also a **shooting button** and a **change weapon type** button. Furthermore, the players also have one button to insert coin and join game.
+There is also a **shooting button** and keeping it pressed executes the special attack of the equipped weapon, and there is another button with which we can **change the weapon type** . Furthermore, the players also have one button to insert coin and join game.
 
 Go to **[Home](https://github.com/jorgegh2/Andro_Dunos/wiki)**

@@ -103,4 +103,7 @@
 
 **IMPORTANT:** Click [here](https://github.com/jorgegh2/Project1/tree/master/docs/User_Interface) to check out our repository where these images are stored.
 
+## Spritesheet of all the UI elements ##
+Click [here](https://github.com/jorgegh2/Andro_Dunos/tree/master/Sprites/UI%20_%20level%20elements) to see the User Interface spritesheets.
+
 Go to **[Home](https://github.com/jorgegh2/Andro_Dunos/wiki)**

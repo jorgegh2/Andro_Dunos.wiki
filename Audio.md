@@ -99,11 +99,11 @@
 
 ## Power Up sounds
 
-* Bonus_PickUp(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Bonus_Pickup.wav)
-* Extra_Life_Pick_Up(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Extra_Life_Pick_Up.wav)
-* Power_Up_Picked(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Power_Up_Picked.wav)
-* Power_Up_UNIT_SHIELDS_EQUIPPED(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Power_Up_UNIT_SHIELDS_EQUIPPED.wav)
-* Power_Up_UNIT_SHIELDS_EQUIPPING(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Power_Up_UNIT_SHIELDS_EQUIPPING.wav)
+* [Bonus_PickUp](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Bonus_Pickup.wav)
+* [Extra_Life_Pick_Up](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Extra_Life_Pick_Up.wav)
+* [Power_Up_Picked](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Power_Up_Picked.wav)
+* [Power_Up_UNIT_SHIELDS_EQUIPPED](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Power_Up_UNIT_SHIELDS_EQUIPPED.wav)
+* [Power_Up_UNIT_SHIELDS_EQUIPPING](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Power_Up_UNIT_SHIELDS_EQUIPPING.wav)
 
 ## UI sounds
 

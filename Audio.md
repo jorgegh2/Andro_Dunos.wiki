@@ -68,11 +68,11 @@
 * [Enemy_Green_Rockets_LAUNCHED](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_Green_Rockets_LAUNCHED.wav)
 * [Enemy_Medium_EXPLOSION](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_Medium_EXPLOSION.wav)
 * [Enemy_Small_EXPLOSION](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_Small_EXPLOSION.wav)
-* Enemy_WHITE_SPRITE_Hit
-* Enemy_lvl_3_SHOOTING_sound
-* Enemy_lvl1_3_shooter_Shot_SOUND
-* Enemy_lvl4_multiple_shooter_SHOT_(next_to_midboss)
-* Enemy_lvl6_Drills_COLLIDE_withPlayerorShield
+* [Enemy_WHITE_SPRITE_Hit](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_WHITE_SPRITE_Hit.wav)
+* [Enemy_lvl_3_SHOOTING_sound](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_lvl1_3_shooter_Shot_SOUND.wav)
+* [Enemy_lvl1_3_shooter_Shot_SOUND](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_lvl1_3_shooter_Shot_SOUND.wav)
+* [Enemy_lvl4_multiple_shooter_SHOT_(next_to_midboss)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_lvl4_multiple_shooter_SHOT_(next%20to%20midboss).wav)
+* [Enemy_lvl6_Drills_COLLIDE_withPlayerorShield](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Enemy_lvl6_Drills_COLLIDE_withPlayerorShield.wav)
 
 ## Boss sounds
 

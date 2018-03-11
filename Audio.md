@@ -24,8 +24,8 @@
 |**BGM 21:**|[Stage 7 - Core](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/14_Stage_7-Core-Loop.ogg)
 |**BGM 22:**|[Stage 7 & Final Boss - Boss Theme ](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/15_Boss_4_(Stage_7)-Loop.ogg)|
 |**BGM 23:**|[Escape ](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/16_Escape-Loop.ogg)
-|**BGM 24:**|[Game Over](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/18_Game_Over.ogg)
-|**BGM 25:**|[Name Entry](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/19_Name-Entry-Loop.ogg)|
+|**BGM 24:**|[Game Over](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/18_Game_Over.ogg)|![](https://github.com/jorgegh2/Andro_Dunos/blob/master/Sprites/AudioWiki_Screenshots/GO.png)
+|**BGM 25:**|[Name Entry](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Music/19_Name-Entry-Loop.ogg)|![](https://github.com/jorgegh2/Andro_Dunos/blob/master/Sprites/AudioWiki_Screenshots/AAA.png)
 
 # FX LIST #
 

@@ -61,8 +61,7 @@
 * [Main_Ships_Ally_BOMB_hit](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Main_Ships_Ally_BOMB_hit.wav)
 * [Main_Ships_Ally_missile_EXPLOSION](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Main_Ships_Ally_missile_EXPLOSION.wav)
 * [Main_Ships_Protective_Units_DESTROYED](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Main_Ships_Protective_Units_DESTROYED.wav)
-* [Player_Death_Explosion]
-(https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Player_Death_Explosion.wav)
+* [Player_Death_Explosion](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Player_Death_Explosion.wav)
 
 ## Enemies sounds
 

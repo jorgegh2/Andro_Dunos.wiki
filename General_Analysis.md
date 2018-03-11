@@ -30,3 +30,4 @@ The game was **released** for Neo-Geo MVS on **June 15** and later, for Neo-Geo 
 
 Originally, Andro Dunos weighted **34 Mb**. Thus, being (with Zed Blade) one of the tiniest and most simple shooter games for the Neo Geo. Its **small size**, was a consequence of the graphics and the sound design being rather **simplistic**. But, the meat and potatoes of Andro Dunos resides in its gameplay, delivering a complex, difficult and fun to play experience.  
 
+![Phicical Game](https://github.com/jorgegh2/Project1/blob/master/docs/misc./phisic_game.png)

@@ -33,32 +33,32 @@
 
 ## Environment sounds
 
-* Environment_ATTACH_sound
-* Environment_lvl2_Elevator_REACHES_END
-* Environment_lvl2_elevator_START
-* Environment_lvl2_Roof_STARTS_falling_and_REACHES_ground
-* Environment_lvl4_roof_FALLING
-* Environment_lvl4_Thunder
-* Environment_Structures_RISING
-* Environment_Vertical_Gravity_Laser_ACTIONING_gravity_change_Loop
-* Evironment_lvl_5_meteorite_pillar_joiners_DESTROYED
+* [Environment_ATTACH_sound](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_ATTACH_sound.wav)
+* [Environment_lvl2_Elevator_REACHES_END](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_lvl2_Elevator_REACHES_END.wav)
+* [Environment_lvl2_elevator_START](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_lvl2_elevator_START.wav)
+* [Environment_lvl2_Roof_STARTS_falling_and_REACHES_ground](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_lvl2_Roof_STARTS_falling_and_REACHES_ground.wav)
+* [Environment_lvl4_roof_FALLING](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_lvl4_roof_FALLING.wav
+* [Environment_lvl4_Thunder](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_lvl4_Thunder.wav)
+* [Environment_Structures_RISING](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_Structures_RISING.wav)
+* [Environment_Vertical_Gravity_Laser_ACTIONING_gravity_change_Loop](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Environment_Vertical_Gravity_Laser_ACTIONING_%20gravity_change_Loop.wav)
+* [Evironment_lvl_5_meteorite_pillar_joiners_DESTROYED](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Evironment_lvl_5_meteorite_pillar_joiners_DESTROYED.wav)
 
 ## Main Ships sounds
  
-* Charged_Special_Attack_Loop
-* Charging_Special_Attack
-* Laser_Shot_Type_CHANGE
-* Laser_Shot_Type-1_(Main Ships)
-* Laser_Shot_Type-2_(Main Ships)
-* Laser_Shot_Type-3_(Main Ships)
-* Laser_Shot_Type-4_(Main Ships)
-* Laser_Special_Attack_Type-1_(Main Ships)
-* Laser_Special_Attack_Type-2_(Main Ships)
-* Laser_Special_Attack_Type-3_(Main Ships)
-* Laser_Special_Attack_Type-4_(Main Ships)
-* Level_Exit_Ship_jumping_Speed_of_Light
-* Level_Exit_after_Succes_(Speed_of_light)
-* Main_Ships_Ally_BOMB_hit
+* [Charged_Special_Attack_Loop](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Charged_Special_Attack_Loop.wav)
+* [Charging_Special_Attack](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Charging_Special_Attack.wav)
+* [Laser_Shot_Type_CHANGE](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Laser_Shot_Type_CHANGE.wav)
+* [Laser_Shot_Type-1_(Main Ships)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Laser_Shot_Type-1_(Main_Ships).wav)
+* [Laser_Shot_Type-2_(Main Ships)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Laser_Shot_Type-2_(Main_Ships).wav)
+* [Laser_Shot_Type-3_(Main Ships)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Laser_Shot_Type-3_(Main_Ships).wav)
+* [Laser_Shot_Type-4_(Main Ships)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Laser_Shot_Type-4_(Main_Ships).wav)
+* [Laser_Special_Attack_Type-1_(Main Ships)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Laser_Special_Attack_Type-1_(Main_Ships).wav)
+* [Laser_Special_Attack_Type-2_(Main Ships)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Laser_Special_Attack_Type-2_(Main_Ships).wav)
+* [Laser_Special_Attack_Type-3_(Main Ships)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Laser_Special_Attack_Type-3_(Main_Ships).wav)
+* [Laser_Special_Attack_Type-4_(Main Ships)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Laser_Special_Attack_Type-4_(Main_Ships).wav)
+* [Level_Exit_Ship_jumping_Speed_of_Light](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Level_Exit_Ship_jumping_Speed_of_Light.wav)
+* [Level_Exit_after_Succes_(Speed_of_light)](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Level_Exit_after_Succes_(Speed_of_light).wav)
+* [Main_Ships_Ally_BOMB_hit](https://github.com/jorgegh2/Andro_Dunos/blob/master/Audio/Sound%20FX/Main_Ships_Ally_BOMB_hit.wav)
 * Main_Ships_Ally_missile_EXPLOSION
 * Main_Ships_Protective_Units_DESTROYED
 * Player_Death_Explosion
